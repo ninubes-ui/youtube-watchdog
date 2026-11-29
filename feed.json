@@ -1,6 +1,6 @@
 {
- "ts": 1795929204,
- "rendered": "2026-11-29 05:13:24",
+ "ts": 1795981874,
+ "rendered": "2026-11-29 19:51:14",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-11-29 05:13 UTC",
+ "last_run": "2026-11-29 19:51 UTC",
  "metrics": {
   "last_title": "Live roblox new game",
   "last_views": 36,
@@ -23,31 +23,15 @@
  },
  "trends": [
   {
-   "title": "Generative AI in Unity and Roblox: what changes in the creator pipeline - Foro3D",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcGJSdkVmOHBDMTFGRi1rdlQySEZmTXloR1BGNG9fVGxWYjE4NjMtaWFNSURjTXpXTXhFdENfSjVaTVFpNVZhNHJOQUQxQkJhTWlfZ19vMnJMQkcyeXpLVENXdzNKaFY4OEEwbkhTUFVlTUlEeGQ5bVhLNXpNTmJQWGlyWHc5dDVuUWczTWJ3SGpkUUJ4YWlhdGlBcWozZUktMm9Vay1Ecko4X1k3alhXWQ?oc=5"
+   "title": "What time is Taco Tuesday in Steal a Brainrot? - Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dGlIX1c4cGNUWHF4TnVoWXEwZTBnRTEtSXlpb3ljbUtpd21OSnczQ3pxZEQ3dWdPT0FQZ25JUy1BQ0hYa3JSWElUYWw4NkVuSDVFRHBYTkpXWGc2MnM5SDE4TlpfWHdqUkNjcVBua0N0N0NzbVVMcw?oc=5"
   },
   {
    "title": "When is the next Grow a Garden update? (Anubis Finale update) - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TaHZpTmdLeTRDWHVwYWZFdnpIVjBwVkpRSlh5RVNxU2lmd3pFWVRnVmtSWXNkeFJvYkFuNHQ0eFhSNWl4UFhEQy1PRDd3Q18zQ19TWUVwamlVbmVtM3pFWFE3SXFiQWxTQUtQbWgwTzdPVTNLRDRJ?oc=5"
-  },
-  {
-   "title": "All Berry plants in Roblox’s Grow a Garden & how to get them - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmJ5UW9aY2l5eUlIUlBuNXB0S0wtU0tMS2VCR0FSY3NWWnFzU2g2YTJaZFZzV0RKNzhMX053cGpiVWFWeHZaNVNlYmlvYmtDUlFCOE00N3RNa05scGlXb0YwLUdPbk0zLTZnVXB2cFdrTGNIeG14WmN3Z0l0OXdjbDlMeUV5TXVpTUNlYVNPZF9VOUtuVURfNU43cVB1Zw?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "11-26 06:32",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "11-26 20:51",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "11-26 20:51",
-   "msg": "Metrik diperbarui: views=6 avg7=1848"
-  },
   {
    "t": "11-26 20:51",
    "msg": "1 tren baru terdeteksi"
@@ -123,14 +107,21 @@
   {
    "t": "11-29 05:13",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "11-29 19:51",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "11-29 19:51",
+   "msg": "Metrik diperbarui: views=36 avg7=1851"
+  },
+  {
+   "t": "11-29 19:51",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "11-23 23:16",
-   "text": "METRIK TURUN: Video 'Motor Butut Sogol Dicuri, Malingnya Malah Nyesel |' hanya 4 views (baseline 1844). Turun -99.8%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "11-24 08:01",
    "text": "METRIK TURUN: Video 'Motor Butut Sogol Dicuri, Malingnya Malah Nyesel |' hanya 4 views (baseline 1845). Turun -99.8%  Laporan sudah kukirim ke Discord.",
@@ -185,10 +176,15 @@
    "t": "11-29 05:13",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
+  },
+  {
+   "t": "11-29 19:51",
+   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
   }
  ],
  "alert": {
   "metric": true,
-  "trend": true
+  "trend": false
  }
 }
