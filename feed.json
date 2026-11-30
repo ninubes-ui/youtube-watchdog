@@ -1,6 +1,6 @@
 {
- "ts": 1795981874,
- "rendered": "2026-11-29 19:51:14",
+ "ts": 1796017794,
+ "rendered": "2026-11-30 05:49:54",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-11-29 19:51 UTC",
+ "last_run": "2026-11-30 05:49 UTC",
  "metrics": {
   "last_title": "Live roblox new game",
   "last_views": 36,
@@ -32,18 +32,6 @@
   }
  ],
  "events": [
-  {
-   "t": "11-26 20:51",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "11-26 20:51",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "11-27 06:22",
-   "msg": "Cek API key: VALID"
-  },
   {
    "t": "11-27 06:22",
    "msg": "Metrik diperbarui: views=36 avg7=1850"
@@ -119,14 +107,21 @@
   {
    "t": "11-29 19:51",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "11-30 05:49",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "11-30 05:49",
+   "msg": "Metrik diperbarui: views=36 avg7=1851"
+  },
+  {
+   "t": "11-30 05:49",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "11-24 08:01",
-   "text": "METRIK TURUN: Video 'Motor Butut Sogol Dicuri, Malingnya Malah Nyesel |' hanya 4 views (baseline 1845). Turun -99.8%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "11-24 21:51",
    "text": "METRIK TURUN: Video 'Motor Butut Sogol Dicuri, Malingnya Malah Nyesel |' hanya 4 views (baseline 1845). Turun -99.8%  Laporan sudah kukirim ke Discord.",
@@ -179,6 +174,11 @@
   },
   {
    "t": "11-29 19:51",
+   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "11-30 05:49",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
