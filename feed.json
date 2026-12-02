@@ -1,6 +1,6 @@
 {
- "ts": 1796086352,
- "rendered": "2026-12-01 00:52:32",
+ "ts": 1796205599,
+ "rendered": "2026-12-02 09:59:59",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,11 +9,11 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-01 00:52 UTC",
+ "last_run": "2026-12-02 09:59 UTC",
  "metrics": {
   "last_title": "Live roblox new game",
   "last_views": 36,
-  "avg7": 1851,
+  "avg7": 1852,
   "delta_pct": "-98.1%"
  },
  "discord": {
@@ -23,39 +23,55 @@
  },
  "trends": [
   {
-   "title": "Grow a Garden Musk Ox pet guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16WlM1T2dJZDlueVp5TkF1cFliQUx3SC1ZQVoxY1ZuU1hUVVM2eU9ZLXVLSVBVcDUwYzBBWEdGQzlIbnhhS1ZtdTNXbVdHLTVWTTBTaEtBblIwbFdrZUJLSzNTN0xfVVpzVTF6Vk4zamZGRXBwYUVwTg?oc=5"
+   "title": "Roblox India chief Sunil Rao exits after six months - Animation Xpress",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUtxeFVBTGkzWGswMDdCb2FnWmlUVWplQlhYNkRHT0dnVC1Ed1ZfOGtqR3hFYmFxZlNTNzlWVXRSZkNucjRVdjR1SmVwOUJ1VG1hcjZYdUxyQ0xlLXc0REUzNjlQRFNxem1vMHI5clpWNUlTdUNyb2hfUklHQVE3am9MRHVzeHgwM2hQeUVSOXRxeUZNbUdwc3pMRW7SAaQBQVVfeXFMT2E1MlE2ZDFlOUhoek55OW1SZzd0Smc0aWJfaDhsalhOVldyVUt5Qkt1Tmo5U3lQd0JkU3k4dW5qWmNYaGppaDFyTEp0bUFQYXhtUDNpb2VDZW5yZXZ4ZTJnUXVoVVVkemlvSkhIMm8yZ0lVdDVoeTA2Z2Z4Y0tEWlhHcWtiR1J5X24xaXhtNnNvSmNLN3lYbTBSY25pM05taUJaZkU?oc=5"
   },
   {
-   "title": "Grow a Garden Sobek guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNFI0UGZwMlItTGNmNVl0V2JQLVExcHZhUGRHbTB1QWxxaWFZeHBJOHVtdkpIcl8wcUl6a28tRTkwRXZLYmJhcDJYT01MbHktMVFHLXhBME0zMU5GTmdyRWpNelh2NzBGaXVRTlRRMFo?oc=5"
+   "title": "ATF 2026: Google, Roblox, and Webtoon unpack how Gen Z and Alpha are turning algorithms and AI into creative tools - Prensario Internacional",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX2k0TEwweUdTbEFCQ0F5MWxrNEgxaERWZGNQb1JqeXAyN2UtTUkxdndtc1Y0YnRjOTBOU1ExdS00NW15RWlBV0R3Tlo2MFhOWU5tRVR6X2tOak16aTI2a25OVG14WVMyYmRnd1NHTmdVQkgwUzQ0WHJYMTdvYmtFcEo5NUdsOTNSNkNTd2w3ZGVQUmlRbEZ2SFlQcG81UWlVOTYzNk91b3ZyVE1GUFoyVnRobGFZRldLYkpYODhKdHdWV1ZTZ01QQTZnRDQ4THdkQXdKbkoxalA4ckhmQVhpazRsUDFIWGNi?oc=5"
+  },
+  {
+   "title": "Grow a Garden 2 codes (December 2026): Full list of GaG 2 codes and how to redeem - Radio Times",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54a0c3MzItTVB1Vmx2SnlOdXRJakg4NkdqNEM1UjNpMjFUdERUci1TNUpmMUphY3p2aFdabWpocHpyM0xhWk9ZX1gtYVd3OUVZREk2SGR5U29UM3UxTnZCaU5aUng2OWI3VmN2QnBnQVZ1YUtxc21La1BHam1vT1E?oc=5"
+  },
+  {
+   "title": "Steal a Brainrot Codes (November 2026): How to Redeem - games.gg",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SMFhkWnZOVXRMODFXYjFPNW5TV0czeldzYzA2LUkydGJ2dWVHeU1DcWkwWlQwMXZPYlZ1dUl2WWRmQVZad05jU1hRRjczQW1wOFc1cFUxU0ZaY3IyaWVST3dyekk?oc=5"
   },
   {
    "title": "Grow a Garden Sage Bliss guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uNGkwTENTTjlHTmdxVEJsMjRLdVM4LWEwM0RWa09HZFBabVpyQXlkZG5VZXFSQVExU0tfM2dYVzRnYml0NTJzZ3R5THRldm9rM3l1RWJWLU4ySVM1d0E3RGRTR2U4STZpWkt6UjB1U2ZJcjlad2hB?oc=5"
   },
   {
+   "title": "Grow a Garden Sobek guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNFI0UGZwMlItTGNmNVl0V2JQLVExcHZhUGRHbTB1QWxxaWFZeHBJOHVtdkpIcl8wcUl6a28tRTkwRXZLYmJhcDJYT01MbHktMVFHLXhBME0zMU5GTmdyRWpNelh2NzBGaXVRTlRRMFo?oc=5"
+  },
+  {
+   "title": "Most Popular Roblox Games: The 15 Most Visited Experiences - games.gg",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlpPT2ZQQVpXM3lPUndKMlFhaTdPdG1yVGpzRlB5SVdHdXNiYS1jM2FzbVRHSFVvTHR6WE1oUmk3a0g4VXRZTm42TzJyN1d4eTdWZTFyRE81VXhvTTFMakVEYmNoYWJtaDEtZEN6N21mTjZrTGFfeVFTZVBsNldQT1lPdzNRT3VsVGpMODBn?oc=5"
+  },
+  {
+   "title": "When is Taco Tuesday in Steal a Brainrot? (December 1, 2026) - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbGpoQk41U09wUDVoNEtJMXZIUnVtOWFOWnpqVHVOTzF1R0kwZ2tDTVQ0X09nSkQ3UlBBOTFMWW5yb2RiRUEyMm1KQ2g3Q0p6VEZwZFNnS21MeU1RVXpuSjh6VHNJQ21uQWNkaG5FRmF6OVRTTk5oQTdUVGNDZm1HZkpKRQ?oc=5"
+  },
+  {
+   "title": "Grow a Garden Musk Ox pet guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16WlM1T2dJZDlueVp5TkF1cFliQUx3SC1ZQVoxY1ZuU1hUVVM2eU9ZLXVLSVBVcDUwYzBBWEdGQzlIbnhhS1ZtdTNXbVdHLTVWTTBTaEtBblIwbFdrZUJLSzNTN0xfVVpzVTF6Vk4zamZGRXBwYUVwTg?oc=5"
+  },
+  {
    "title": "Grow a Garden Amarok guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtSFRiVDNKVGxlZU5FQWlOd2JqWEcyVGV6cnhOSzFiUXVHR3JmT21SRDJVX244VVEzamdVcE5hcDJIY3IwY2ZGdGZQWUtwNnFSaDNxWlZ2bzVNMlktaU1UNW9yY3RSRVJKak9uVkg1VjJZdw?oc=5"
+  },
+  {
+   "title": "Split or Steal Brainrot Codes (December 2026) - Beebom",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vR21pYUtjZmg5RWJRNFFyNWFqNUVmaXhvZmo3YXU0dmVWcW1pMWpMYjRGN0FtMjF4U1VieERuZkhvcnlwYkNNcE5PMUFIMFBFMjFzOUQxUDJhMEM0QlHSAWNBVV95cUxQRGhjR1psTkJQVmNRQklCZ2NKVFBlOFdBejJuVjJNaFNjSUxBV1dKbzFVY3dOdDAwTF9sWWNFdS05elV2bVVMcW1fZjFLX3cxZXoxR3p3Z3BWQ09HTDZ1QkpuR0U?oc=5"
+  },
+  {
+   "title": "Be a Brainrot Codes (December 2026) - Beebom",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zY2FRVzJnRWk4ME9fUTBMOUFhZDhmS2hsbFNrYm9oRThoNkE4VFdSMERFMk1KWTRGRVRlZXotZW1TRDNUSnZ3TWlGc3IxV2pF0gFWQVVfeXFMTlJxX0RuNVRqeFpTbzVSY0VGSkZzZkpZWFk4TVRBdFZBbnRGS2RLTmdVRWExdXMwdE9CNmZvdDRZOEVuT0ZYaTR6Wk1OMXctOU5mUVVwa1E?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "11-27 20:36",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "11-27 20:36",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "11-28 05:58",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "11-28 05:58",
-   "msg": "Metrik diperbarui: views=36 avg7=1851"
-  },
   {
    "t": "11-28 05:58",
    "msg": "Discord: terkirim"
@@ -127,14 +143,25 @@
   {
    "t": "12-01 00:52",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-02 09:59",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-02 09:59",
+   "msg": "Metrik diperbarui: views=36 avg7=1852"
+  },
+  {
+   "t": "12-02 09:59",
+   "msg": "8 tren baru terdeteksi"
+  },
+  {
+   "t": "12-02 09:59",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "11-25 06:41",
-   "text": "METRIK TURUN: Video 'Motor Butut Sogol Dicuri, Malingnya Malah Nyesel |' hanya 4 views (baseline 1846). Turun -99.8%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "11-25 20:58",
    "text": "METRIK TURUN: Video 'Motor Butut Sogol Dicuri, Malingnya Malah Nyesel |' hanya 4 views (baseline 1846). Turun -99.8%  Laporan sudah kukirim ke Discord.",
@@ -187,6 +214,11 @@
   },
   {
    "t": "12-01 00:52",
+   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-02 09:59",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
