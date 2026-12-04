@@ -1,6 +1,6 @@
 {
- "ts": 1796307706,
- "rendered": "2026-12-03 14:21:46",
+ "ts": 1796387881,
+ "rendered": "2026-12-04 12:38:01",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-03 14:21 UTC",
+ "last_run": "2026-12-04 12:37 UTC",
  "metrics": {
   "last_title": "Live roblox new game",
   "last_views": 36,
@@ -23,24 +23,36 @@
  },
  "trends": [
   {
-   "title": "KY AG calls for stores to pull Roblox gift cards for holiday shopping season - The Courier-Journal",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYmgyQW1OQWdENk9RQkxUeTQ4S2VWQi0wblNka3VIM28zUjdpeGxYMXdMTzk3VEFxZlE3UUk2WUNEc0liTTEyWThfS19DSkxlOGRua0FBTXlYT3NZRDZ6cFYxRDI0ZjZQT2RqR0xCczFITXVUandmcFRucEZ2OFBNYmFqbWZUbEtvYWF1NjZ0ZUVRUGtHaFZHMGptMVpxSkN3cGpPak5RZDdnR1ZwOENBYXI0bkd3WVFqcFktMXktMW44eFlYZEpNRllJcUphTVlWUkt3d2VQWDZVTHprYzI4?oc=5"
-  },
-  {
    "title": "Kentucky attorney general asks retailers to remove Roblox gift cards - WKYT",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTktCUUozTmd6VmpaRHFhTlZvZFNDSXhYMzRDeEstY1ZsUW1Ub1RFaWlKVHRCOVF3WmdScDhRbl9ZeFd5azIyY0NYb0J0WG9LNGJEeC1EQ1VtaDFVMmxqX3hkbFBTZVY2M3N1eG9ld1pERXB1dlV6R1dPTFpaelVCWnFpNWpKclMzS0NKclJqT3VCdFA2NHJnZGZFMmFMelE?oc=5"
   },
   {
-   "title": "King Legacy Trading Value List (December 2026) – Roblox - Pro Game Guides",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlVkktOU5Pd0lBc05tQm1NVGN0RjBsSU03VVZua2tHYUZMRVpNaGJScWxwZmlXWHdmUmg1aTlnVjRrVjd4ZXZLekRhMndxU2pBM3VLaUxoeTIwQ0JiSDdoUzdmYlN5am02SHkwZnJyaE41VHA2RkdBWFBRcw?oc=5"
+   "title": "KY AG calls for stores to pull Roblox gift cards for holiday shopping season - The Courier-Journal",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYmgyQW1OQWdENk9RQkxUeTQ4S2VWQi0wblNka3VIM28zUjdpeGxYMXdMTzk3VEFxZlE3UUk2WUNEc0liTTEyWThfS19DSkxlOGRua0FBTXlYT3NZRDZ6cFYxRDI0ZjZQT2RqR0xCczFITXVUandmcFRucEZ2OFBNYmFqbWZUbEtvYWF1NjZ0ZUVRUGtHaFZHMGptMVpxSkN3cGpPak5RZDdnR1ZwOENBYXI0bkd3WVFqcFktMXktMW44eFlYZEpNRllJcUphTVlWUkt3d2VQWDZVTHprYzI4?oc=5"
   },
   {
-   "title": "Roblox Grow a Garden 2 Redeem Codes – December 2026 - MMO Culture",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFd0tUVVltRElDNnA5OVNEZFh0VTVaRFlCajhTWEsyY01hYW1GWG9tYU5zQUFhRUlDUVRpZEJUSkxvUnFhRXM4eUlmVDZGUnVmckxOcjZ4Y2dEWUZzWFlpNzJ6S2JIYkZHZG5lWF9TZWFPTnFBcXAtMkV6Tk8?oc=5"
+   "title": "Roblox Smirk Face: How to Get the Man Face for Free - games.gg",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmNUb3NST1V1cVgtVzJBd0FIMkVleVIyWEw4SDZiSDJ5NkxZX3IzMkVHMldPSTFoRVM5MzNUTk9aSEhIcF9sYnUxSFR6VzQ0ai1lLW1FMlVRWlRFcG5DaUFnaUxsUnVpRWo3eXRUZjZHa21uQ1lPaWZvRVF0TlgzbXFvQm4?oc=5"
   },
   {
-   "title": "Grow a Garden 2 codes (December 2026): Full list of GaG 2 codes and how to redeem - Radio Times",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54a0c3MzItTVB1Vmx2SnlOdXRJakg4NkdqNEM1UjNpMjFUdERUci1TNUpmMUphY3p2aFdabWpocHpyM0xhWk9ZX1gtYVd3OUVZREk2SGR5U29UM3UxTnZCaU5aUng2OWI3VmN2QnBnQVZ1YUtxc21La1BHam1vT1E?oc=5"
+   "title": "Roblox Smiles Codes (December 2026) - Beebom",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IX3BEQXBvdGg0YlU2b3dQNkM5TUpXMzdHM1ZpRGRfNFNhRS1EY0hUc0E0U0R3SmxnazZPczB0YnhwMUFoeGdZZHd4eWJNMzFB0gFWQVVfeXFMUEpaRW8zZXh3bmplSEoxUHd1ZjlfYWxUT21aWFVidnJSTmI0Z0tXVXYtWktyVF80dGItajFfcURjLWU0a3E4TXNDR1lfLU9zLTRucFJIN0E?oc=5"
+  },
+  {
+   "title": "Roblox Update 1.000.035 Patch Notes (v2.65) - UpdateCrazy",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nV1A4Qm8xTmJGUWozQUVGQ2VJbEdhYXFqeGZ1czltYkV5eXdFYXJHUlpJa1VnQUdjQkZZZGtpWWtURHZmOGNZV2dldmQ1YU0yaGVPcm54VndmZnNGLWREcVloWGUwUzlTZFR1RURsV2E2akQ3?oc=5"
+  },
+  {
+   "title": "Roblox: Steal a Brainrot Redeem Codes – December 2026 - MMO Culture",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLTG1kVzU2bnAxYVNtVjVzSXVYdE5HTml5Y2dianFwV3hLSm92WlRNd0pNckpUdjNGcXdGMkdLYnJOY3JEa1RTX3JUWW9pN1dFSmlaUVEwam9ZeGg4TkowYTYwRHB3bk55R1RiYlgwenU1NExNdFNTallmcm5hdw?oc=5"
+  },
+  {
+   "title": "How to Get Meowl in Steal a Brainrot: What to Know Before You Try - EGamersWorld",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjh3U2pEWnBlWTItNWM4WDRSaWNwT1A3UmVEUEVqLTA0ME1sbG02eXRLcmI3VVpfTW9XMnp3YmphZGI3Q0NBV1FWeHEtTGl1Uk40RWtHN2wxbmRaUllkYVo2ZGxOOXBzMHFqNlZNU3R6RjhIb3NOUjNLS2FvaFVpOGJ6NzFLb2VXeE1XallDVXM5SzJRX1E?oc=5"
+  },
+  {
+   "title": "Steal a Brainrot codes (December 2026) for rare brainrots - GamesRadar+",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TY3VWUG9wc3N2cGFYV0wzSmVDak9aOGNFdjE1Z2dhWWt4a01DNlh5ZXBzdjFiNjZ0Zi1qT01GU00yb1dRMlpBazR1bGpZbEY0ZHdWTGdCcXBRY25UbzBIWk94c1Z5TC1qZUs0MkNFb3hDeFZDSGFDR0tLaVpTS0k?oc=5"
   },
   {
    "title": "Steal a Brainrot Codes (November 2026): How to Redeem - games.gg",
@@ -51,43 +63,15 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbGpoQk41U09wUDVoNEtJMXZIUnVtOWFOWnpqVHVOTzF1R0kwZ2tDTVQ0X09nSkQ3UlBBOTFMWW5yb2RiRUEyMm1KQ2g3Q0p6VEZwZFNnS21MeU1RVXpuSjh6VHNJQ21uQWNkaG5FRmF6OVRTTk5oQTdUVGNDZm1HZkpKRQ?oc=5"
   },
   {
-   "title": "Split or Steal Brainrot Codes (December 2026) - Beebom",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vR21pYUtjZmg5RWJRNFFyNWFqNUVmaXhvZmo3YXU0dmVWcW1pMWpMYjRGN0FtMjF4U1VieERuZkhvcnlwYkNNcE5PMUFIMFBFMjFzOUQxUDJhMEM0QlHSAWNBVV95cUxQRGhjR1psTkJQVmNRQklCZ2NKVFBlOFdBejJuVjJNaFNjSUxBV1dKbzFVY3dOdDAwTF9sWWNFdS05elV2bVVMcW1fZjFLX3cxZXoxR3p3Z3BWQ09HTDZ1QkpuR0U?oc=5"
+   "title": "Steal A Brainrot Private Server Links (December 2026) - Pro Game Guides",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53U1I5UGN1V0ZfeFlpREVEV1JaNklvUzJLa0ZqZWxULS1DcEpEZVR0VWhtY01Jejc2S0NIeGVvZklKMkdsU2RLSFgtWlo5SWZ5V0EwTWY0NGV5eUFka25XcHV4U1N1VDlvOUQyeFFtd1lDWWhRbWt0aC1lNA?oc=5"
   },
   {
    "title": "Most Popular Roblox Games: The 15 Most Visited Experiences - games.gg",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlpPT2ZQQVpXM3lPUndKMlFhaTdPdG1yVGpzRlB5SVdHdXNiYS1jM2FzbVRHSFVvTHR6WE1oUmk3a0g4VXRZTm42TzJyN1d4eTdWZTFyRE81VXhvTTFMakVEYmNoYWJtaDEtZEN6N21mTjZrTGFfeVFTZVBsNldQT1lPdzNRT3VsVGpMODBn?oc=5"
-  },
-  {
-   "title": "Be a Brainrot Codes (December 2026) - Beebom",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zY2FRVzJnRWk4ME9fUTBMOUFhZDhmS2hsbFNrYm9oRThoNkE4VFdSMERFMk1KWTRGRVRlZXotZW1TRDNUSnZ3TWlGc3IxV2pF0gFWQVVfeXFMTlJxX0RuNVRqeFpTbzVSY0VGSkZzZkpZWFk4TVRBdFZBbnRGS2RLTmdVRWExdXMwdE9CNmZvdDRZOEVuT0ZYaTR6Wk1OMXctOU5mUVVwa1E?oc=5"
-  },
-  {
-   "title": "Roblox RENPO Codes (December 2026) - GameRant",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZbVYzRVdMMEpBR0E4TDBERzUxTi15YWFIeEtqZF9URk15RHV5WXBaMnVZWnBQVlh2bHdoekVxUjBGako0V25DRlRWMlJoTGN4ai1xeTlTdktqOUE?oc=5"
-  },
-  {
-   "title": "Error Code 262 Roblox: What It Means and How to Fix It - games.gg",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mRmdIMnU4YlQwNEh4QVlPZXhnWEZyd2VmSVR2aTIwbk5FSVpFYVBxUjdtQ0JzM3FWVEdOTWhJaVRXMVJxWk9hUXh0dDBtQ2hqTm5HclkzVnYtamt3VUQydHQwSVpmcUs3eFdQNFJtOGhuZw?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "11-29 05:13",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "11-29 05:13",
-   "msg": "Metrik diperbarui: views=36 avg7=1851"
-  },
-  {
-   "t": "11-29 05:13",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "11-29 05:13",
-   "msg": "Discord: terkirim"
-  },
   {
    "t": "11-29 19:51",
    "msg": "Cek API key: VALID"
@@ -159,14 +143,25 @@
   {
    "t": "12-03 14:21",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-04 12:37",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-04 12:37",
+   "msg": "Metrik diperbarui: views=36 avg7=1852"
+  },
+  {
+   "t": "12-04 12:37",
+   "msg": "7 tren baru terdeteksi"
+  },
+  {
+   "t": "12-04 12:37",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "11-26 06:32",
-   "text": "METRIK TURUN: Video 'Motor Butut Sogol Dicuri, Malingnya Malah Nyesel |' hanya 4 views (baseline 1847). Turun -99.8%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "11-26 20:51",
    "text": "METRIK TURUN: Video 'Motor Butut Sogol Dicuri, Malingnya Malah Nyesel |' hanya 6 views (baseline 1848). Turun -99.7%  Laporan sudah kukirim ke Discord.",
@@ -219,6 +214,11 @@
   },
   {
    "t": "12-03 14:21",
+   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-04 12:37",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
