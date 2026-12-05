@@ -1,6 +1,6 @@
 {
- "ts": 1796449508,
- "rendered": "2026-12-05 05:45:08",
+ "ts": 1796500044,
+ "rendered": "2026-12-05 19:47:24",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,11 +9,11 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-05 05:45 UTC",
+ "last_run": "2026-12-05 19:47 UTC",
  "metrics": {
   "last_title": "Live roblox new game",
   "last_views": 36,
-  "avg7": 1852,
+  "avg7": 1853,
   "delta_pct": "-98.1%"
  },
  "discord": {
@@ -35,31 +35,19 @@
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nV1A4Qm8xTmJGUWozQUVGQ2VJbEdhYXFqeGZ1czltYkV5eXdFYXJHUlpJa1VnQUdjQkZZZGtpWWtURHZmOGNZV2dldmQ1YU0yaGVPcm54VndmZnNGLWREcVloWGUwUzlTZFR1RURsV2E2akQ3?oc=5"
   },
   {
+   "title": "How to Get Meowl in Steal a Brainrot: What to Know Before You Try - EGamersWorld",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjh3U2pEWnBlWTItNWM4WDRSaWNwT1A3UmVEUEVqLTA0ME1sbG02eXRLcmI3VVpfTW9XMnp3YmphZGI3Q0NBV1FWeHEtTGl1Uk40RWtHN2wxbmRaUllkYVo2ZGxOOXBzMHFqNlZNU3R6RjhIb3NOUjNLS2FvaFVpOGJ6NzFLb2VXeE1XallDVXM5SzJRX1E?oc=5"
+  },
+  {
    "title": "Grow a Garden Christmas Update Guide: 11 New Seeds, Ornament Sprinkler & Best Pets to Prepare - MMOexp",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkNMb3FrM3Y5azNmMUlUX3JPOFU4N001VENTR01qV0YzbW4yLVF3T01kM2NXRnAxRUtsZnBuNDU2QkJ1NEF6Q1pqX29XdjBJdFBTZDQyTFl2b19Yd1VkYVl6aGhNd1JSYU5vS3gydWxld3YzWHVBcXlILW12V211YTFXcHFkSUxrckQ0bFBnOTFLMjhTcF9vRFBFcFFfUlZEOTNaM1pDSW1Odnlyejc0RnZVS1NRc0FzWUo1UWZIbw?oc=5"
   },
   {
-   "title": "How to Get Meowl in Steal a Brainrot: What to Know Before You Try - EGamersWorld",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjh3U2pEWnBlWTItNWM4WDRSaWNwT1A3UmVEUEVqLTA0ME1sbG02eXRLcmI3VVpfTW9XMnp3YmphZGI3Q0NBV1FWeHEtTGl1Uk40RWtHN2wxbmRaUllkYVo2ZGxOOXBzMHFqNlZNU3R6RjhIb3NOUjNLS2FvaFVpOGJ6NzFLb2VXeE1XallDVXM5SzJRX1E?oc=5"
+   "title": "Best Roblox Phonk ID Codes (December 2026) - GameRant",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BbFdlZXRiRVpfaG9UNVVqWVNuNXgta2ZIemkzRnJBa0U1Vms3QTZnR2J3a3VSTmhpblIyZW1ZRTJfWnVhcl9HVHhqR2Z5RXNmUTVTRHZXTkEyWjJL?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "11-30 05:49",
-   "msg": "Metrik diperbarui: views=36 avg7=1851"
-  },
-  {
-   "t": "11-30 05:49",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-01 00:52",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-01 00:52",
-   "msg": "Metrik diperbarui: views=36 avg7=1851"
-  },
   {
    "t": "12-01 00:52",
    "msg": "4 tren baru terdeteksi"
@@ -131,14 +119,25 @@
   {
    "t": "12-05 05:45",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-05 19:47",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-05 19:47",
+   "msg": "Metrik diperbarui: views=36 avg7=1853"
+  },
+  {
+   "t": "12-05 19:47",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-05 19:47",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "11-27 06:22",
-   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1848). Turun -98.1%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "11-27 20:36",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1850). Turun -98.1%  Laporan sudah kukirim ke Discord.",
@@ -191,6 +190,11 @@
   },
   {
    "t": "12-05 05:45",
+   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-05 19:47",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
