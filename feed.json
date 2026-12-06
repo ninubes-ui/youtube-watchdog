@@ -1,15 +1,15 @@
 {
- "ts": 1796500044,
- "rendered": "2026-12-05 19:47:24",
+ "ts": 1796534953,
+ "rendered": "2026-12-06 05:29:13",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1853). Turun -98.1%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-05 19:47 UTC",
+ "last_run": "2026-12-06 05:29 UTC",
  "metrics": {
   "last_title": "Live roblox new game",
   "last_views": 36,
@@ -25,10 +25,6 @@
   {
    "title": "Roblox Smirk Face: How to Get the Man Face for Free - games.gg",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTmNUb3NST1V1cVgtVzJBd0FIMkVleVIyWEw4SDZiSDJ5NkxZX3IzMkVHMldPSTFoRVM5MzNUTk9aSEhIcF9sYnUxSFR6VzQ0ai1lLW1FMlVRWlRFcG5DaUFnaUxsUnVpRWo3eXRUZjZHa21uQ1lPaWZvRVF0TlgzbXFvQm4?oc=5"
-  },
-  {
-   "title": "Roblox Smiles Codes (December 2026) - Beebom",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IX3BEQXBvdGg0YlU2b3dQNkM5TUpXMzdHM1ZpRGRfNFNhRS1EY0hUc0E0U0R3SmxnazZPczB0YnhwMUFoeGdZZHd4eWJNMzFB0gFWQVVfeXFMUEpaRW8zZXh3bmplSEoxUHd1ZjlfYWxUT21aWFVidnJSTmI0Z0tXVXYtWktyVF80dGItajFfcURjLWU0a3E4TXNDR1lfLU9zLTRucFJIN0E?oc=5"
   },
   {
    "title": "Roblox Update 1.000.035 Patch Notes (v2.65) - UpdateCrazy",
@@ -48,18 +44,6 @@
   }
  ],
  "events": [
-  {
-   "t": "12-01 00:52",
-   "msg": "4 tren baru terdeteksi"
-  },
-  {
-   "t": "12-01 00:52",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-02 09:59",
-   "msg": "Cek API key: VALID"
-  },
   {
    "t": "12-02 09:59",
    "msg": "Metrik diperbarui: views=36 avg7=1852"
@@ -135,14 +119,21 @@
   {
    "t": "12-05 19:47",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-06 05:29",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-06 05:29",
+   "msg": "Metrik diperbarui: views=36 avg7=1853"
+  },
+  {
+   "t": "12-06 05:29",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "11-27 20:36",
-   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1850). Turun -98.1%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "11-28 05:58",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
@@ -197,10 +188,15 @@
    "t": "12-05 19:47",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
+  },
+  {
+   "t": "12-06 05:29",
+   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1853). Turun -98.1%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
   }
  ],
  "alert": {
   "metric": true,
-  "trend": true
+  "trend": false
  }
 }
