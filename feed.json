@@ -1,44 +1,41 @@
 {
- "ts": 1796622725,
- "rendered": "2026-12-07 05:52:05",
+ "ts": 1796692082,
+ "rendered": "2026-12-08 01:08:02",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1171 views (baseline 1853). Turun -36.8%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1167 views (baseline 1794). Turun -34.9%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-07 05:52 UTC",
+ "last_run": "2026-12-08 01:08 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
-  "last_views": 1171,
+  "last_views": 1167,
   "avg7": 1794,
-  "delta_pct": "-36.8%"
+  "delta_pct": "-34.9%"
  },
  "discord": {
   "ok": true,
   "channel": "#general",
   "detail": "HTTP 200"
  },
- "trends": [],
+ "trends": [
+  {
+   "title": "All Grow a Garden 2 codes for December 2026: Earn sheckles with free seeds - PC Gamer",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RQVVxTlFsbElFaE1jSzM0N2t6aWcxZFZNSnlXRHVnSEM5Qm81UUZfdHhpSUlFNUxGZ1JFZ1ZQUzhCN3BEOEdrdmt1VWhpYXRjRTlKSm1nUjE0LW9EVzFteVhmTQ?oc=5"
+  },
+  {
+   "title": "Steal a Brainrot codes (December 2026) - Maximise your moneymaker brainrots - Pocket Gamer",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jOUtvWmQ3M0w4clIzU0l2dnJfTGQ2ZkRSTllUcHRCY2ZLTXBKZnMtb1hnT2FHMEpzWkZEWXVOY2FUOEttOE9IVFV0SVBKMWlzdmczNWJoSzVEZGx5YWtsTktwRHgwdm03Q2c?oc=5"
+  },
+  {
+   "title": "Grow a Garden Christmas Update Guide: 11 New Seeds, Ornament Sprinkler & Best Pets to Prepare - MMOexp",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSkNMb3FrM3Y5azNmMUlUX3JPOFU4N001VENTR01qV0YzbW4yLVF3T01kM2NXRnAxRUtsZnBuNDU2QkJ1NEF6Q1pqX29XdjBJdFBTZDQyTFl2b19Yd1VkYVl6aGhNd1JSYU5vS3gydWxld3YzWHVBcXlILW12V211YTFXcHFkSUxrckQ0bFBnOTFLMjhTcF9vRFBFcFFfUlZEOTNaM1pDSW1Odnlyejc0RnZVS1NRc0FzWUo1UWZIbw?oc=5"
+  }
+ ],
  "events": [
-  {
-   "t": "12-04 12:37",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-04 12:37",
-   "msg": "Metrik diperbarui: views=36 avg7=1852"
-  },
-  {
-   "t": "12-04 12:37",
-   "msg": "7 tren baru terdeteksi"
-  },
-  {
-   "t": "12-04 12:37",
-   "msg": "Discord: terkirim"
-  },
   {
    "t": "12-05 05:45",
    "msg": "Cek API key: VALID"
@@ -110,14 +107,25 @@
   {
    "t": "12-07 05:52",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-08 01:08",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-08 01:08",
+   "msg": "Metrik diperbarui: views=1167 avg7=1794"
+  },
+  {
+   "t": "12-08 01:08",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-08 01:08",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "11-29 05:13",
-   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "11-29 19:51",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
@@ -172,10 +180,15 @@
    "t": "12-07 05:52",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1171 views (baseline 1853). Turun -36.8%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
+  },
+  {
+   "t": "12-08 01:08",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1167 views (baseline 1794). Turun -34.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
   }
  ],
  "alert": {
   "metric": true,
-  "trend": false
+  "trend": true
  }
 }
