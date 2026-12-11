@@ -1,6 +1,6 @@
 {
- "ts": 1796868813,
- "rendered": "2026-12-10 02:13:33",
+ "ts": 1796965773,
+ "rendered": "2026-12-11 05:09:33",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-10 02:13 UTC",
+ "last_run": "2026-12-11 05:09 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1208,
@@ -23,36 +23,28 @@
  },
  "trends": [
   {
-   "title": "Scaling Build for the U.S. and Beyond - Roblox",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlAzaEUxZE5LQUtGdm9iT25sZHhYaElXWHdtcVU1aWRDSWZxVk02cXh4dlZSVWNpTW1UUGdwZFR3ZF9VSU5BbEZGMXR5MDJ1SkVWa0VtZUM4S3E4TDAwNk5DX3BLYXVFUEI1SVVKLURzenAteUIxZkIwZndvTFZrLXNKaw?oc=5"
+   "title": "Roblox Build AI Game Tool Reaches U.S. Players and Draws Criticism - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaWVLd2l1bnhkNVFiTUw2YTI3YVo0U04waFpKTUUtNmtVQzBta1pLVzMzQlFaMXRsd2lHMWVaQm04YjY0UUVpRlZtcURnMGdUcF80ck5rM1Bfemxob01faEp0QUNUcnJnSFFaTlp2RUstdUpIaXo4NzBSZEJQdlZhMl9KZVA4YmJIaS01VGZLenByMm5UNnBWTld0NTJWUkVsWmc?oc=5"
   },
   {
    "title": "Roblox: Practical Basketball Redeem Codes – December 2026 - MMO Culture",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObjBNOUlNWHlpdVc5S3BBMHU5dUd0MlBmS2VqSk9TWVRudGZDbGs3MGVMR2hLREN6dksxSVRybUduVzNvY2FCT285NDZ3VTVPN01MU3FDV3Y1Wjd3QnlHNjNaWDlBb3RjRTJfYUdJNnlUOGwxVzhRS1BnbjhVaVlVSGZrQQ?oc=5"
   },
   {
-   "title": "Roblox opens its Build AI game maker to US kids as young as 9 - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXYwOG1CVHlMX21qS0NlV2ZfLTdsLXo0RWdFcXp5N3dCQlppTUJpNEtySmw5WDZmNEV5M2x6eDZMdThSZDNwZF9JUDJ6c3ZPd0pZcjdpd2FOQlRZNVoyOGdNSGtXWTAyek5EMnV5T2xha0kzc09XWWlnaHZoLTk2LUtjTUxCVzYtMHVmS2hYSFhBZjA?oc=5"
-  },
-  {
-   "title": "Roblox brings its AI game maker Build to the US after 1.3 million alpha users - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLTQ0UUd4bVhrOF84ZkU5aGdQa3VfNDRzZlRWWDJLU3FJWksxU092XzlIVVZlREJOUER1NVh1b3A1RUtoUmQ0eEVHRlhDRmdCZjB2b3VhTVoyamVqS1FUUUMzRXNOR2VaUGtpR2d0QTZ5THh4UzdTU0NFYkFfQkQzTWpnZjBKYlNldlRwZXBOYXNHdlA4OXQ5UE9RZVI2dkp6S0xFVE1XTTZ5RDZoOUtMeHRnYzZkVEpoMzVHYzhGbVIyanpXYllJ?oc=5"
-  },
-  {
-   "title": "Robbing in ERLC Roblox to save up for a new car part 1. - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOHBHYVZ2LXVWamhHaFVxSmRfWVBVTmRLVS00VFNhd3dPY3dFUU5rUjRLWXVuSUotTk0zdXBIdEkybEpXdHEtRm51djdrTFRTOFUycEJKMC0zSmxLZk4zNTBHV2J2clFZMjJfYUZPVEFvd0d6cnFtdUo2NFE3bHZtOVg0TTZpVU0wM0JhdlExS1hnSnZWenZnVENEdEhSVWRsVDNvOVFxOVRrLVhPQ1hwX2ZiMW5CSUk?oc=5"
+   "title": "Roblox Puts Game Creation in the Hands of Players With No Coding Experience - Spiel Times",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVm1oM3VmcFIwOFQ0di00czdxa3dMWDlOR0xJeDZ0cWZKRGxPR1Z6WWM2M1FoQTd1NEdfdXBvQTdsLVU0bzRIcUFTVU80V3R5U3BrQ3ZUbU1EaFdJaElhVVNBR0NfaEhPYmN3SEExY3hud2VoSnFTS0s1Z05CRzR0VVZrc3lmX1J5QjRNWUtycHNrUV93akJMTHJHbXZTUDBIWXZtYXFfQ2V1VmpqT0E?oc=5"
   },
   {
    "title": "Grow a Garden Peppermint Delight guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXJiUEpZYVUwTF9SeHBaTmxyelYzU1EwWFEyZEZGNHlnbjdlYXhOV2pNcDFsd052TmdQR1FlM0xNT3diOTRTN2xicGJOb0RjM190REJ3LWhNNWZWODFzU2ZCNVlVY3hkQU16b0NGUGw5TTEtbEJaWkpWMV9nZzJqSjBB?oc=5"
   },
   {
-   "title": "Steal a Brainrot Los Keymen ritual guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXo1UlhHT2trRjJfOXBVMlh1SnRGOXhPT3oyQVQ3N2JWbVRwTURKYlRwUFBoNFJkcGNacDNwT1BoVnd3Z1FmQTNVYkhWR1lfc2pTS2lPczdUZlN0WjZPRGhJZjkwaV9ULXd3Yy1GMFlpeUFfcU90T3BEeWUtbjRKVVZsZXo?oc=5"
-  },
-  {
    "title": "How to get Keyman in Steal a Brainrot - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTmdmcmxnS0I4dExNUDZ0bVB5UjZpUXN0c1pFZnB2bmpqdDA5RmQ4dm01ZFI4bEZzdS1vTEVTazN1aDcybHVNbV8tRkU0Ylg3d1NTMDdaZ3ZqTTVHSnZUSTRFWGdfT2IwOXZsbmRtZ1ljWnFqZW1Meg?oc=5"
+  },
+  {
+   "title": "Steal a Brainrot Los Keymen ritual guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXo1UlhHT2trRjJfOXBVMlh1SnRGOXhPT3oyQVQ3N2JWbVRwTURKYlRwUFBoNFJkcGNacDNwT1BoVnd3Z1FmQTNVYkhWR1lfc2pTS2lPczdUZlN0WjZPRGhJZjkwaV9ULXd3Yy1GMFlpeUFfcU90T3BEeWUtbjRKVVZsZXo?oc=5"
   },
   {
    "title": "Grow a Garden North Star guide - Sportskeeda",
@@ -64,22 +56,6 @@
   }
  ],
  "events": [
-  {
-   "t": "12-06 19:47",
-   "msg": "Metrik diperbarui: views=36 avg7=1853"
-  },
-  {
-   "t": "12-06 19:47",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-06 19:47",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-07 05:52",
-   "msg": "Cek API key: VALID"
-  },
   {
    "t": "12-07 05:52",
    "msg": "Metrik diperbarui: views=1171 avg7=1794"
@@ -151,14 +127,25 @@
   {
    "t": "12-10 02:13",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-11 05:09",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-11 05:09",
+   "msg": "Metrik diperbarui: views=1208 avg7=1800"
+  },
+  {
+   "t": "12-11 05:09",
+   "msg": "2 tren baru terdeteksi"
+  },
+  {
+   "t": "12-11 05:09",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-02 09:59",
-   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1851). Turun -98.1%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-03 14:21",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
@@ -211,6 +198,11 @@
   },
   {
    "t": "12-10 02:13",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1800). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-11 05:09",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1800). Turun -32.9%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
