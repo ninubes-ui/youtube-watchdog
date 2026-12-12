@@ -1,20 +1,20 @@
 {
- "ts": 1796965773,
- "rendered": "2026-12-11 05:09:33",
+ "ts": 1797051536,
+ "rendered": "2026-12-12 04:58:56",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1800). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1800). Turun -32.8%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-11 05:09 UTC",
+ "last_run": "2026-12-12 04:58 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
-  "last_views": 1208,
+  "last_views": 1209,
   "avg7": 1800,
-  "delta_pct": "-32.9%"
+  "delta_pct": "-32.8%"
  },
  "discord": {
   "ok": true,
@@ -23,55 +23,19 @@
  },
  "trends": [
   {
-   "title": "Roblox Build AI Game Tool Reaches U.S. Players and Draws Criticism - Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaWVLd2l1bnhkNVFiTUw2YTI3YVo0U04waFpKTUUtNmtVQzBta1pLVzMzQlFaMXRsd2lHMWVaQm04YjY0UUVpRlZtcURnMGdUcF80ck5rM1Bfemxob01faEp0QUNUcnJnSFFaTlp2RUstdUpIaXo4NzBSZEJQdlZhMl9KZVA4YmJIaS01VGZLenByMm5UNnBWTld0NTJWUkVsWmc?oc=5"
-  },
-  {
-   "title": "Roblox: Practical Basketball Redeem Codes – December 2026 - MMO Culture",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObjBNOUlNWHlpdVc5S3BBMHU5dUd0MlBmS2VqSk9TWVRudGZDbGs3MGVMR2hLREN6dksxSVRybUduVzNvY2FCT285NDZ3VTVPN01MU3FDV3Y1Wjd3QnlHNjNaWDlBb3RjRTJfYUdJNnlUOGwxVzhRS1BnbjhVaVlVSGZrQQ?oc=5"
-  },
-  {
    "title": "Roblox Puts Game Creation in the Hands of Players With No Coding Experience - Spiel Times",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVm1oM3VmcFIwOFQ0di00czdxa3dMWDlOR0xJeDZ0cWZKRGxPR1Z6WWM2M1FoQTd1NEdfdXBvQTdsLVU0bzRIcUFTVU80V3R5U3BrQ3ZUbU1EaFdJaElhVVNBR0NfaEhPYmN3SEExY3hud2VoSnFTS0s1Z05CRzR0VVZrc3lmX1J5QjRNWUtycHNrUV93akJMTHJHbXZTUDBIWXZtYXFfQ2V1VmpqT0E?oc=5"
   },
   {
+   "title": "Steal a Brainrot Christmas Update 2026 Guide - EGamersWorld",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEEyVWNVQXp1SlpacHhWTmdNWVpfR09iQklLWlVlMU51dzQzeVdCWHlQank5NmRvQzNTZi16MENlY2ZkUjhHWWpXcjJaUXAwcjVrT2ZEcFRIS3k3VjkxUzNJbE85N2xfTjBSbVdoYWZfQy1aR1NiVDBOaUd5T3BmSTB5YXpIQ2ttTnpCUDlIdXFJblh4aXc?oc=5"
+  },
+  {
    "title": "Grow a Garden Peppermint Delight guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXJiUEpZYVUwTF9SeHBaTmxyelYzU1EwWFEyZEZGNHlnbjdlYXhOV2pNcDFsd052TmdQR1FlM0xNT3diOTRTN2xicGJOb0RjM190REJ3LWhNNWZWODFzU2ZCNVlVY3hkQU16b0NGUGw5TTEtbEJaWkpWMV9nZzJqSjBB?oc=5"
-  },
-  {
-   "title": "How to get Keyman in Steal a Brainrot - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1GTmdmcmxnS0I4dExNUDZ0bVB5UjZpUXN0c1pFZnB2bmpqdDA5RmQ4dm01ZFI4bEZzdS1vTEVTazN1aDcybHVNbV8tRkU0Ylg3d1NTMDdaZ3ZqTTVHSnZUSTRFWGdfT2IwOXZsbmRtZ1ljWnFqZW1Meg?oc=5"
-  },
-  {
-   "title": "Steal a Brainrot Los Keymen ritual guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcXo1UlhHT2trRjJfOXBVMlh1SnRGOXhPT3oyQVQ3N2JWbVRwTURKYlRwUFBoNFJkcGNacDNwT1BoVnd3Z1FmQTNVYkhWR1lfc2pTS2lPczdUZlN0WjZPRGhJZjkwaV9ULXd3Yy1GMFlpeUFfcU90T3BEeWUtbjRKVVZsZXo?oc=5"
-  },
-  {
-   "title": "Grow a Garden North Star guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NQVVzVU5UUFBhTVBsaHF6MGhmY1lEcVZHMHJjYUZ1UkVoUFFueTlkMDd3ZDV1YnBvVzlXaG92TU54X24tTW5MRjFpUmdjTkszNmUxOVFCYTJjajkyZlVmb2Z6Yk5GVE9fdG1ZcHlMVTF1NEpXdFk0?oc=5"
-  },
-  {
-   "title": "Grow a Garden Glacier Turtle guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RMEMwcnRwdHBoajN1dmkzRnNUb2MyZVMxTjZMX3dHQ0EwUFNJTTROMHNsdGdjMGxhQTcwVUU1VVNBcWNMaTFvZjdFUjNDUnRnRlVIQjJNSkxmYkRLTVVacTRnWXE3c3RZWlhQYzJ0YmQzbm9MenRvcHNDdzg?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-07 05:52",
-   "msg": "Metrik diperbarui: views=1171 avg7=1794"
-  },
-  {
-   "t": "12-07 05:52",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-08 01:08",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-08 01:08",
-   "msg": "Metrik diperbarui: views=1167 avg7=1794"
-  },
   {
    "t": "12-08 01:08",
    "msg": "1 tren baru terdeteksi"
@@ -143,14 +107,25 @@
   {
    "t": "12-11 05:09",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-12 04:58",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-12 04:58",
+   "msg": "Metrik diperbarui: views=1209 avg7=1800"
+  },
+  {
+   "t": "12-12 04:58",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-12 04:58",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-03 14:21",
-   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-04 12:37",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
@@ -204,6 +179,11 @@
   {
    "t": "12-11 05:09",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1800). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-12 04:58",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1800). Turun -32.8%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
  ],
