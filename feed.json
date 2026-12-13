@@ -1,6 +1,6 @@
 {
- "ts": 1797051536,
- "rendered": "2026-12-12 04:58:56",
+ "ts": 1797133667,
+ "rendered": "2026-12-13 03:47:47",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-12 04:58 UTC",
+ "last_run": "2026-12-13 03:47 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1209,
@@ -23,8 +23,8 @@
  },
  "trends": [
   {
-   "title": "Roblox Puts Game Creation in the Hands of Players With No Coding Experience - Spiel Times",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVm1oM3VmcFIwOFQ0di00czdxa3dMWDlOR0xJeDZ0cWZKRGxPR1Z6WWM2M1FoQTd1NEdfdXBvQTdsLVU0bzRIcUFTVU80V3R5U3BrQ3ZUbU1EaFdJaElhVVNBR0NfaEhPYmN3SEExY3hud2VoSnFTS0s1Z05CRzR0VVZrc3lmX1J5QjRNWUtycHNrUV93akJMTHJHbXZTUDBIWXZtYXFfQ2V1VmpqT0E?oc=5"
+   "title": "Roblox Faces: Free Faces and How to Change Your Face - games.gg",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1h3Wlh1VGwzR2RiZ2dRek91UThveUtCaWJ1Y0VRRl9wTWtYR2ZtalhVUldudlhZWDhyNTJhTU96TXYxYzRlWGFwTzJCbC1rN0FzRm85S0FjSWdaYXVRamFoeHpLdEltVEctZ2FlU3VjVi1XMjJQeXl0U0ZobFc1YllKaWVTUQ?oc=5"
   },
   {
    "title": "Steal a Brainrot Christmas Update 2026 Guide - EGamersWorld",
@@ -36,22 +36,6 @@
   }
  ],
  "events": [
-  {
-   "t": "12-08 01:08",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-08 01:08",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-08 22:58",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-08 22:58",
-   "msg": "Metrik diperbarui: views=1208 avg7=1800"
-  },
   {
    "t": "12-08 22:58",
    "msg": "8 tren baru terdeteksi"
@@ -123,14 +107,25 @@
   {
    "t": "12-12 04:58",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-13 03:47",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-13 03:47",
+   "msg": "Metrik diperbarui: views=1209 avg7=1800"
+  },
+  {
+   "t": "12-13 03:47",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-13 03:47",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-04 12:37",
-   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-05 05:45",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
@@ -183,6 +178,11 @@
   },
   {
    "t": "12-12 04:58",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1800). Turun -32.8%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-13 03:47",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1800). Turun -32.8%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
