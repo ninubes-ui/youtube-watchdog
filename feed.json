@@ -1,20 +1,20 @@
 {
- "ts": 1797217591,
- "rendered": "2026-12-14 03:06:31",
+ "ts": 1797326541,
+ "rendered": "2026-12-15 09:22:21",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1800). Turun -32.8%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1801). Turun -32.9%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-14 03:06 UTC",
+ "last_run": "2026-12-15 09:22 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1209,
   "avg7": 1801,
-  "delta_pct": "-32.8%"
+  "delta_pct": "-32.9%"
  },
  "discord": {
   "ok": true,
@@ -23,51 +23,43 @@
  },
  "trends": [
   {
-   "title": "snipe for animals #roblox - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOekU2bVkxNnlTdDY4MkVsZnVQWUw2QXpTVmY0V0lrMFROREtOdFRlR1E4VF9uVzdXcDBBaWlBYzRzOFBDMm84V0o1UzVCV1VmeDByRXp3a2t2NXVhRkFHUlFmQTBqbnMtLXBUZnZ4ZkFDRTRfQllYbkx0cUtjRS0tMER6RjhZVG5iVmFwRElkZw?oc=5"
+   "title": "ITV Studios’ Zoo 55 Launches “Thunderbirds” Game on Roblox - Señal News - Senal News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTZtTmtHcVZtNjQ0cF9SMm1LQmM5Uy1NaHNsbEhONkV4Q2kyMnhkdWJxSmM5Q3V5aHhWUmdkTkpKeG9nLTQ3WXQ3OUo3VE1FbU5JUTNhNFRpaUczVmZoY0FfOGNVR0xlSjJNQlBlVUc0b0RiaVVFWDRpMmtSSkNydTZuQjdmMVlib1dpd0JLQjMyQdIBlwFBVV95cUxPT3hjRG1QZU9wWlBXOTRndTdFY084aDE5LV9lRDVQaDBQRDY3YmEtcEVpU3B1Nnd6Yk9xaDVVd3BhUWllSVVSMHNIdTUtZ3hoS3dTTTFWV2RrYm1jNUJQbXpsQnUwVmNoTDVFd21xaEpPaW5Zbl8zcHpnU1IxeDJaS0pXX0RHbzlpUTZtR3BqcXNvT2FLSUdB?oc=5"
   },
   {
-   "title": "Roblox Faces: Free Faces and How to Change Your Face - games.gg",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ1h3Wlh1VGwzR2RiZ2dRek91UThveUtCaWJ1Y0VRRl9wTWtYR2ZtalhVUldudlhZWDhyNTJhTU96TXYxYzRlWGFwTzJCbC1rN0FzRm85S0FjSWdaYXVRamFoeHpLdEltVEctZ2FlU3VjVi1XMjJQeXl0U0ZobFc1YllKaWVTUQ?oc=5"
+   "title": "Thunderbirds Are Go on Roblox: Iconic U.K. TV Show Becomes Immersive Experience - Yahoo News UK",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55NUpZd0ItMEpYemhBOXo2dzhJZTZKdUpvNFVXRHhFVlFiRC15RHVMdC1EbzhEblJUbTRnb2JJVmJoWWpUWnd5bTZMOXZoaVlpVFNMU3hvcGVPQTRWdVhHZDZsbDZJOHQtT2NLUmQ0ZjVHMDFQRm0xbUlLZw?oc=5"
   },
   {
-   "title": "roblox dance # roblox - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZWNvUzlua3hNTXJlZzZ0MWlHSjlzQm9zRDlTZVk1Rk55cjVJbXRYUDZIZTNkbFdTOXhUODlTeTc0WGwyTDlPMlJkS2tnYjUyQXdqSjQ5eUVwNG82QmlwczJmSGdfTHdmeERwSldrVkJQS1Q5YjdoTE9DRUJVVVNjZEZUb1FxV0xB?oc=5"
+   "title": "In This Town, Nobody Ever Gets Sick #roblox #robloxjumpscare #robloxstory #terrifyingtales #animation #fyp - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZVpIMzNOSzEwd284aGxfU3pKaHRTVjhfOHQzTExtLUROYU5jcWwtSnRjanFlWHpycnFQM2JrMjV1dTBzX0c4a3RsdEVFWlFWNmJlTUdQZldjeF9jZUxJQTEwUkdjZkZMWnBpTWhJUUQ2UDFKQlE2QlJkZFhzYlpYZHhVN0o5NlNvZ0dQSnEzWm5JVFQ5dHgwSmg1RUNrV2o0MXkzMUhpVmdSQ3BhR0U4MkdYRXBoT3gybmcwMWxLU3JBWE5NWXkxaTIwUmtaNVYxWEY1WUVxLXRUZl9qQWFvMk1QeGhENnNLSzBhQ1RZNTZDTGFn?oc=5"
   },
   {
-   "title": "Watch the end for the best script in it so far still making it #stealabrainrot#fyp#delta#scripts#roblox - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZEdGUC1oX28xc2hTTDBJaEFFYW5QS3NTUkdYT0Q0UmJWMnRoaldPRXJ3VENMV3dGaTB4SUFYYW1PRWliMUNZTGd6ZVZhR3BzOFRxVlU1amdPektZNjZsTzEwd1Z3OU4wV3d4SHlmNVMtc0E5ZjFJQTNMODNlTlBwTVFZYlhLRUdKWjRiUTFtcWs3ZEVubXdtZjRsNm5QRGQ2QWVCbk9wT25KOWdNQ1VZcEl0dTh0NzdNOXl1ZWxselNldUtHeXpfME9ZU3ZyamNsLUs3Y0tiVmpXZWtkajNaLW8tZGpfUllTbEQxWkk3WEhkZUV6cEFqMDln?oc=5"
+   "title": "Grow a Garden Holly Blossom guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JZXBIUjNCWjZydzVOSXAxSU9fQkIydF9idXMxX2JWdlVyV2ZfWFExQU5XOWppaXk0SWV2RmpCMDJQVEdHM05JTDlEZkJmZzE1MFJkdjZPanlQQS14aUFyWWlYbWpRSllibkxPU3E2TWdFd1l6YWlXUE1DNA?oc=5"
   },
   {
    "title": "Steal a Brainrot Shop: All Gear Prices and Rebirth Unlocks - games.gg",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVTc3SHZaaWFrcHRCRlhpWHNlMjlzYlR6Y20yVXNSbEJqc0V4YXBkMGFJVHpIN3kxUHJ6Zlo1bUhaRTJmdm9VcG1kVjlHSndId2xJNnRCTGJBckpSbG1KRkU3RTNQLWtOZVBESGdZUklrS2hOZll1NkUyeVZ6dGE0dEVoVEdhalo3N3NOTHdPeDZiTi1Vcmc?oc=5"
   },
   {
-   "title": "Steal a Brainrot Christmas Update 2026 Guide - EGamersWorld",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZEEyVWNVQXp1SlpacHhWTmdNWVpfR09iQklLWlVlMU51dzQzeVdCWHlQank5NmRvQzNTZi16MENlY2ZkUjhHWWpXcjJaUXAwcjVrT2ZEcFRIS3k3VjkxUzNJbE85N2xfTjBSbVdoYWZfQy1aR1NiVDBOaUd5T3BmSTB5YXpIQ2ttTnpCUDlIdXFJblh4aXc?oc=5"
+   "title": "Steal a Brainrot Christmas Update Guide: New Brainrots, Star Lucky Block & Krampus Fusion - MMOexp",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFNOc0RXdGFiR2llcDczVzhldVJBYWZpOXZ2M3IzbWc5d3NuT3Z6ZnVuRTc4SU1JaTB4c0NsWm5VY3RSZExQNFZGR09WeGR3OEJUNE40MGJhWmxOQ09QWjFLYkRJRVNBMXpzeklaVUhSOElxVzNnYjBJMkQ5Z2NsRE5MakxvQ2FDbFVOT2gtQ2hYNmFyZ2VwZHdnREZNOXJPRGUyeUMwOEExMm9QY19KRlBrZ243X2h5Y0E?oc=5"
+  },
+  {
+   "title": "Grow a Garden Frost Behemoth guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qU3BVSDJRYTg3VUlJNFRoT1F5WEltVXRTdXRJdXZhYVktdm82MDIzVWg2VklnWlFTQ0RYcmh0SmE0eVRNWEU1VEhlUkFfYmpteHZRaXRuWnkyaE42TU1rZWMzMnBsSUxBSVVtWHBvVXZhcDdIVWdLNWVOMDI?oc=5"
   },
   {
    "title": "Strawberry Elephant Steal a Brainrot: Income and How to Get - games.gg",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQzVieWEwVTFRRXJQUlNXRFc1OW10WndzZ2U0c2prbzByaUNkcDhjNGFsZVRsOXJRalVxS21MM2hkZFhsYU90TU1oSUppQ3ZlQ3FzTktxLU9wNHYtai1TZnJrN3pEQ1ZVSlM5SHlGLW5CRllnNzBoUmgxZ1BOa3BaWEwwemlpdEVYc3JiczhkTkEzNHk5bTFXSm96SWY?oc=5"
+  },
+  {
+   "title": "Grow a Garden Everfrost Antler guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBMjJZQzVRNFpIV2FLdE9FSUxLZDV1Ym1GQ0tUZy1rZ0Q2S3RncW44d1dnWnVrTEdaZ3JralB1MVFTSlYxX0FkZHl5Mzh6aGJwRTNXUnpLSm4xNERJdDhDZHQwdWk0TnNMSHBFbUNUX3VxVTlhWS0wXzE5MHFvZGM?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-09 09:13",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-09 09:13",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-10 02:13",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-10 02:13",
-   "msg": "Metrik diperbarui: views=1208 avg7=1800"
-  },
   {
    "t": "12-10 02:13",
    "msg": "2 tren baru terdeteksi"
@@ -139,14 +131,25 @@
   {
    "t": "12-14 03:06",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-15 09:22",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-15 09:22",
+   "msg": "Metrik diperbarui: views=1209 avg7=1801"
+  },
+  {
+   "t": "12-15 09:22",
+   "msg": "7 tren baru terdeteksi"
+  },
+  {
+   "t": "12-15 09:22",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-05 19:47",
-   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1852). Turun -98.1%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-06 05:29",
    "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1853). Turun -98.1%  Laporan sudah kukirim ke Discord.",
@@ -200,6 +203,11 @@
   {
    "t": "12-14 03:06",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1800). Turun -32.8%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-15 09:22",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1801). Turun -32.9%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
  ],
