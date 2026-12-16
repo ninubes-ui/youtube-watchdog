@@ -1,20 +1,20 @@
 {
- "ts": 1797399003,
- "rendered": "2026-12-16 05:30:03",
+ "ts": 1797453762,
+ "rendered": "2026-12-16 20:42:42",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1801). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-16 05:30 UTC",
+ "last_run": "2026-12-16 20:42 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
-  "last_views": 1209,
+  "last_views": 1210,
   "avg7": 1801,
-  "delta_pct": "-32.9%"
+  "delta_pct": "-32.8%"
  },
  "discord": {
   "ok": true,
@@ -23,16 +23,16 @@
  },
  "trends": [
   {
-   "title": "ITV Studios’ Zoo 55 Launches “Thunderbirds” Game on Roblox - Señal News - Senal News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTZtTmtHcVZtNjQ0cF9SMm1LQmM5Uy1NaHNsbEhONkV4Q2kyMnhkdWJxSmM5Q3V5aHhWUmdkTkpKeG9nLTQ3WXQ3OUo3VE1FbU5JUTNhNFRpaUczVmZoY0FfOGNVR0xlSjJNQlBlVUc0b0RiaVVFWDRpMmtSSkNydTZuQjdmMVlib1dpd0JLQjMyQdIBlwFBVV95cUxPT3hjRG1QZU9wWlBXOTRndTdFY084aDE5LV9lRDVQaDBQRDY3YmEtcEVpU3B1Nnd6Yk9xaDVVd3BhUWllSVVSMHNIdTUtZ3hoS3dTTTFWV2RrYm1jNUJQbXpsQnUwVmNoTDVFd21xaEpPaW5Zbl8zcHpnU1IxeDJaS0pXX0RHbzlpUTZtR3BqcXNvT2FLSUdB?oc=5"
-  },
-  {
    "title": "Stay tuned 2 hours of roblox - NewsBreak: Local News & Alerts",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUXEtaFJmS05MLXlTQUZGbFhXbHRxUmdkaTJjT2F2ZXVKYm1EMHNCV2VFMTJZbzFMLWdieWFoVXRSY1ZRajNRV1p5SHVyVENac1RHM1FJQXRydHh2SVdZSUFpZGw0MURGUTZTUUg5U3ZTTW5ZY1VVZEc2UUxaMHlUbGVEazhBejFmYVpCbg?oc=5"
   },
   {
    "title": "GUILD WARS Roblox codes (December 2026) - Destructoid",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ra0x6RFpJc2JQbURORkVvckptMW9uTGtGcDZ1a3NOZWtMN3lqUFUwN2J0OEFjOWV2T0w4cXVpMVBZYnJVQ3A3RERyYzJOUlRaQnItemptcGg2bVRmQUlaZUZB?oc=5"
+  },
+  {
+   "title": "Roblox’s new AI game tool pits quality against quantity - The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSl9RMEpiQnlXbkM1LUNNeVNnQmVCUVhuM0xtTHRYUUJxY1Qta2gyNWNLZ0kxREVXS2NoRk5IUnl2WTN6Skt3OXBLZkhubFBqVDd2OUhWVExsSFFIN2ctR0hISjdfcklGWWl5SzBJbHJfaTNtRW1rSFZIcTlwV1BKbF9UTmxWVkh1Y0l4UlN0dzdMYUNjdHBrQTZBT1c4S2dla2tnaA?oc=5"
   },
   {
    "title": "Grow a Garden Holly Blossom guide - Sportskeeda",
@@ -57,25 +57,13 @@
   {
    "title": "Strawberry Elephant Steal a Brainrot: Income and How to Get - games.gg",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQzVieWEwVTFRRXJQUlNXRFc1OW10WndzZ2U0c2prbzByaUNkcDhjNGFsZVRsOXJRalVxS21MM2hkZFhsYU90TU1oSUppQ3ZlQ3FzTktxLU9wNHYtai1TZnJrN3pEQ1ZVSlM5SHlGLW5CRllnNzBoUmgxZ1BOa3BaWEwwemlpdEVYc3JiczhkTkEzNHk5bTFXSm96SWY?oc=5"
+  },
+  {
+   "title": "Fortnite Steal the Brainrot codes (December 2026) - Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmJ6S1BDOU9SMHh1TS0tdHJZb3UyLU5ueHZjQlpXTFF6WmI3clRPT3F6d3VlbHJhWkota0VlTXRVSFdvYjlnNVNlbHpuTTZPWmxITV9jdnBheF9mNGhMeF9nRWN4RHJjS2psdXVFT2NDeFMzMlFJblNzQlR2MHVnLQ?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-11 05:09",
-   "msg": "2 tren baru terdeteksi"
-  },
-  {
-   "t": "12-11 05:09",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-12 04:58",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-12 04:58",
-   "msg": "Metrik diperbarui: views=1209 avg7=1800"
-  },
   {
    "t": "12-12 04:58",
    "msg": "1 tren baru terdeteksi"
@@ -147,14 +135,25 @@
   {
    "t": "12-16 05:30",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-16 20:42",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-16 20:42",
+   "msg": "Metrik diperbarui: views=1210 avg7=1801"
+  },
+  {
+   "t": "12-16 20:42",
+   "msg": "2 tren baru terdeteksi"
+  },
+  {
+   "t": "12-16 20:42",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-06 19:47",
-   "text": "METRIK TURUN: Video 'Live roblox new game' hanya 36 views (baseline 1853). Turun -98.1%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-07 05:52",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1171 views (baseline 1853). Turun -36.8%  Laporan sudah kukirim ke Discord.",
@@ -208,6 +207,11 @@
   {
    "t": "12-16 05:30",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1801). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-16 20:42",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
  ],
