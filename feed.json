@@ -1,6 +1,6 @@
 {
- "ts": 1797481451,
- "rendered": "2026-12-17 04:24:11",
+ "ts": 1797528845,
+ "rendered": "2026-12-17 17:34:05",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,11 +9,11 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-17 04:24 UTC",
+ "last_run": "2026-12-17 17:34 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1210,
-  "avg7": 1801,
+  "avg7": 1802,
   "delta_pct": "-32.8%"
  },
  "discord": {
@@ -23,32 +23,32 @@
  },
  "trends": [
   {
+   "title": "Roblox starts testing pre-roll video ads that creators can't turn off - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXluTDZrUHdVeXFjeHIteERRaEFETWl4NzhIYTlsdVE0RE9SY19VeGgtYzY3aWFHNWl0MktjaGd4T2FyelZSRERYQnFNbUJBRGtKMHNtRGJ6QkVfaXE0S21KS2Nxd2l4Vm5GMUtTSmdWX3FwSy1Ga3U0aFluOEFFWWFZRzhzd1BhVUttelAwMy1EcVRTMmx4QWc2LVU?oc=5"
+  },
+  {
    "title": "Anime Pixel Legends Codes (December 2026) - Anime Pixel Legends [Roblox] Guide - IGN",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
   },
   {
-   "title": "GUILD WARS Roblox codes (December 2026) - Destructoid",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ra0x6RFpJc2JQbURORkVvckptMW9uTGtGcDZ1a3NOZWtMN3lqUFUwN2J0OEFjOWV2T0w4cXVpMVBZYnJVQ3A3RERyYzJOUlRaQnItemptcGg2bVRmQUlaZUZB?oc=5"
+   "title": "The Survival Games Roblox codes (December 2026) - Destructoid",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jZnNlT1Y3SUxjSU9ad2hkRTJGYjRrR3dBQ0NwS2xxM0cweHdCWUh2VFpYaTBtRDU3VzNMX3lsR0Y3aXFTbnJreDY0bV9QTFc2LXpEMUVxOFVjSHVUbFRjLVdMSUh0eTRGMmdfZA?oc=5"
+  },
+  {
+   "title": "‘Jumanji: Open World’ Sets Dual Fortnite-Roblox Tie-In Events With ‘Steal a Brainrot’ Game Creator (EXCLUSIVE) - Variety",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWp5dGZlVjlmbGtjX3ZNSzRSS3phUzNyRk9qNHAwTFg3c1o0TEVaM2VMc0dseUlZNVZRRjVyREJhUHZQT3ROc1VmQ0c0Z0puNnZUVFlHQnpFQkxPQ1ZYODhGVXBvUkRWblhQcVR4R1djR2Q4OWN0SGZpbFRRc3p4b3JrV0szeUc2eHh1V3picHJCR2FPamFCcVZpRTNWQUU?oc=5"
+  },
+  {
+   "title": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release - The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQV21CVUFBTjFBWkpGcUNYRmpSTkEzTXVsa09vVkxVd0FKNU16c28wYnhlTF9KMTQteXhVRnotWjV2Q1VTMjNCSmxGbWNuZlh0ZGFQbGk3bjdZOWJYRGRncm1jS2xpWjNxZ0NkY05tY3YtN2tKbFIxdWluR2MwVnk4WlZ1WHJvZ24zYkp0ZmpXcEIwcFBSdXNZbkFNLXNIRFZ0cGJPR1hTUlBNOWFJUFIxc0N3ZFhoMGJNcXA4bVpiMjZwMHR5VXhtQWdPZ09kTEJpOWllVnduOWM0RmFJQ25nbVNHeXJuSy1VLTNOakE5ZFM2YWpNNmx3QXBLNGxwUG1FY3JfbzZUZXpxUmYtd3NmU1ZMWVRCRkZuSmptaERDYmg3azRvRExmREpRamkxdndEbkdvOdIBugJBVV95cUxPNF9QZlROV3BOcm0wUWlvblQ2QWhacFB1TGFVcnJPTW5TamtGR0t1cUdRaWJDRGk5Z09BZHZTRkxCOEMzR3EtR1ZOVmJuWlo4UU1oS290Q01kakxDN1Y0VUh6NmplUVp2QTlpczRGR3JTanVGaWQ2WmltVUVFODEwaU1FVDAzUGpqRmdHNkdfclNyQmpoV3JZc2REQk04TkJoTkhGWU9WT0xDbkxxSkV0TGxvcHhobDV4QW1DVFloTThnak9INFZRUXhMM3VneklSemRzc0hVNkRFRkdCaDcwc1dablRtbGxSdG1qbTJwckdpVmtfZTFuOU1YaW9oVEpWaUk4dDBYUUVPVXc0NzdVV2JFVzBURjBaTVZyMDdsMjY2TFoxZTNNNmNYSnkyYWc5dHAyVGFOZWFWUQ?oc=5"
   },
   {
    "title": "Roblox’s new AI game tool pits quality against quantity - The Straits Times",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSl9RMEpiQnlXbkM1LUNNeVNnQmVCUVhuM0xtTHRYUUJxY1Qta2gyNWNLZ0kxREVXS2NoRk5IUnl2WTN6Skt3OXBLZkhubFBqVDd2OUhWVExsSFFIN2ctR0hISjdfcklGWWl5SzBJbHJfaTNtRW1rSFZIcTlwV1BKbF9UTmxWVkh1Y0l4UlN0dzdMYUNjdHBrQTZBT1c4S2dla2tnaA?oc=5"
   },
   {
-   "title": "Grow a Garden Holly Blossom guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JZXBIUjNCWjZydzVOSXAxSU9fQkIydF9idXMxX2JWdlVyV2ZfWFExQU5XOWppaXk0SWV2RmpCMDJQVEdHM05JTDlEZkJmZzE1MFJkdjZPanlQQS14aUFyWWlYbWpRSllibkxPU3E2TWdFd1l6YWlXUE1DNA?oc=5"
-  },
-  {
-   "title": "Grow a Garden Frost Behemoth guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1qU3BVSDJRYTg3VUlJNFRoT1F5WEltVXRTdXRJdXZhYVktdm82MDIzVWg2VklnWlFTQ0RYcmh0SmE0eVRNWEU1VEhlUkFfYmpteHZRaXRuWnkyaE42TU1rZWMzMnBsSUxBSVVtWHBvVXZhcDdIVWdLNWVOMDI?oc=5"
-  },
-  {
-   "title": "Steal a Brainrot Christmas Update Guide: New Brainrots, Star Lucky Block & Krampus Fusion - MMOexp",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbFNOc0RXdGFiR2llcDczVzhldVJBYWZpOXZ2M3IzbWc5d3NuT3Z6ZnVuRTc4SU1JaTB4c0NsWm5VY3RSZExQNFZGR09WeGR3OEJUNE40MGJhWmxOQ09QWjFLYkRJRVNBMXpzeklaVUhSOElxVzNnYjBJMkQ5Z2NsRE5MakxvQ2FDbFVOT2gtQ2hYNmFyZ2VwZHdnREZNOXJPRGUyeUMwOEExMm9QY19KRlBrZ243X2h5Y0E?oc=5"
-  },
-  {
-   "title": "Grow a Garden Everfrost Antler guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBMjJZQzVRNFpIV2FLdE9FSUxLZDV1Ym1GQ0tUZy1rZ0Q2S3RncW44d1dnWnVrTEdaZ3JralB1MVFTSlYxX0FkZHl5Mzh6aGJwRTNXUnpLSm4xNERJdDhDZHQwdWk0TnNMSHBFbUNUX3VxVTlhWS0wXzE5MHFvZGM?oc=5"
+   "title": "What time is Taco Tuesday in Steal a Brainrot? - Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dGlIX1c4cGNUWHF4TnVoWXEwZTBnRTEtSXlpb3ljbUtpd21OSnczQ3pxZEQ3dWdPT0FQZ25JUy1BQ0hYa3JSWElUYWw4NkVuSDVFRHBYTkpXWGc2MnM5SDE4TlpfWHdqUkNjcVBua0N0N0NzbVVMcw?oc=5"
   },
   {
    "title": "Fortnite Steal the Brainrot codes (December 2026) - Dexerto",
@@ -56,22 +56,6 @@
   }
  ],
  "events": [
-  {
-   "t": "12-13 03:47",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-13 03:47",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-14 03:06",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-14 03:06",
-   "msg": "Metrik diperbarui: views=1209 avg7=1801"
-  },
   {
    "t": "12-14 03:06",
    "msg": "5 tren baru terdeteksi"
@@ -143,14 +127,25 @@
   {
    "t": "12-17 04:24",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-17 17:34",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-17 17:34",
+   "msg": "Metrik diperbarui: views=1210 avg7=1802"
+  },
+  {
+   "t": "12-17 17:34",
+   "msg": "4 tren baru terdeteksi"
+  },
+  {
+   "t": "12-17 17:34",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-08 01:08",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1167 views (baseline 1794). Turun -34.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-08 22:58",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1794). Turun -32.7%  Laporan sudah kukirim ke Discord.",
@@ -203,6 +198,11 @@
   },
   {
    "t": "12-17 04:24",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-17 17:34",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
