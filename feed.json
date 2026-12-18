@@ -1,20 +1,20 @@
 {
- "ts": 1797528845,
- "rendered": "2026-12-17 17:34:05",
+ "ts": 1797565335,
+ "rendered": "2026-12-18 03:42:15",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1802). Turun -32.9%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-17 17:34 UTC",
+ "last_run": "2026-12-18 03:42 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1210,
   "avg7": 1802,
-  "delta_pct": "-32.8%"
+  "delta_pct": "-32.9%"
  },
  "discord": {
   "ok": true,
@@ -22,6 +22,10 @@
   "detail": "HTTP 200"
  },
  "trends": [
+  {
+   "title": "Roblox Giftsplosion Returns - IGN India",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CNGpFdFdEbjdjajRCbVVzdGttSjlnMGgzZzU0WVU1TEMzRmM2UXJjblptNXhqLURDUEhwd1l1SnlJc0xkS2Rqd3dVLXZLcEx6SzBMRm8tTTRycUE3TTQ2UFRCQ2dwY05xczJR?oc=5"
+  },
   {
    "title": "Roblox starts testing pre-roll video ads that creators can't turn off - Startup Fortune",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVXluTDZrUHdVeXFjeHIteERRaEFETWl4NzhIYTlsdVE0RE9SY19VeGgtYzY3aWFHNWl0MktjaGd4T2FyelZSRERYQnFNbUJBRGtKMHNtRGJ6QkVfaXE0S21KS2Nxd2l4Vm5GMUtTSmdWX3FwSy1Ga3U0aFluOEFFWWFZRzhzd1BhVUttelAwMy1EcVRTMmx4QWc2LVU?oc=5"
@@ -39,39 +43,27 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWp5dGZlVjlmbGtjX3ZNSzRSS3phUzNyRk9qNHAwTFg3c1o0TEVaM2VMc0dseUlZNVZRRjVyREJhUHZQT3ROc1VmQ0c0Z0puNnZUVFlHQnpFQkxPQ1ZYODhGVXBvUkRWblhQcVR4R1djR2Q4OWN0SGZpbFRRc3p4b3JrV0szeUc2eHh1V3picHJCR2FPamFCcVZpRTNWQUU?oc=5"
   },
   {
-   "title": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release - The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQV21CVUFBTjFBWkpGcUNYRmpSTkEzTXVsa09vVkxVd0FKNU16c28wYnhlTF9KMTQteXhVRnotWjV2Q1VTMjNCSmxGbWNuZlh0ZGFQbGk3bjdZOWJYRGRncm1jS2xpWjNxZ0NkY05tY3YtN2tKbFIxdWluR2MwVnk4WlZ1WHJvZ24zYkp0ZmpXcEIwcFBSdXNZbkFNLXNIRFZ0cGJPR1hTUlBNOWFJUFIxc0N3ZFhoMGJNcXA4bVpiMjZwMHR5VXhtQWdPZ09kTEJpOWllVnduOWM0RmFJQ25nbVNHeXJuSy1VLTNOakE5ZFM2YWpNNmx3QXBLNGxwUG1FY3JfbzZUZXpxUmYtd3NmU1ZMWVRCRkZuSmptaERDYmg3azRvRExmREpRamkxdndEbkdvOdIBugJBVV95cUxPNF9QZlROV3BOcm0wUWlvblQ2QWhacFB1TGFVcnJPTW5TamtGR0t1cUdRaWJDRGk5Z09BZHZTRkxCOEMzR3EtR1ZOVmJuWlo4UU1oS290Q01kakxDN1Y0VUh6NmplUVp2QTlpczRGR3JTanVGaWQ2WmltVUVFODEwaU1FVDAzUGpqRmdHNkdfclNyQmpoV3JZc2REQk04TkJoTkhGWU9WT0xDbkxxSkV0TGxvcHhobDV4QW1DVFloTThnak9INFZRUXhMM3VneklSemRzc0hVNkRFRkdCaDcwc1dablRtbGxSdG1qbTJwckdpVmtfZTFuOU1YaW9oVEpWaUk4dDBYUUVPVXc0NzdVV2JFVzBURjBaTVZyMDdsMjY2TFoxZTNNNmNYSnkyYWc5dHAyVGFOZWFWUQ?oc=5"
+   "title": "Jumanji: Open World takes over Roblox and Fortnite Brainrot games - Inven Global",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1ZmODJyaHVWSFhwcU1HdDZBVF96dV8wRmZZbHRla3k3S3RxdnBTdHR1MTFnRFluZERqbXBKOGNsMG4zZ0JNMGZBSmNpd2RtdFJGSjBqUGR0eElVa0FjNzlvVk9samxrT1doeWh1UGNnS3BxcGlOamdOTm5WbGNtckxhVVlScTFCb0c3LWNDb19LQ2dkdGV5TURFcWVtNFZoMnN1SWJmWl9OSjQ?oc=5"
+  },
+  {
+   "title": "Roblox Giftsplosion Returns - IGN Pakistan",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80UDR5R1lOODBKdjFoS0lKLWpEcHZxWDk0VXV3NW1YU1JBNkdQQ2hjdnNFN0VJT3FOWVFwQTB5SEoyei0yajlIMFRBWVNkQV9TQmV3c1BSZVhIREtEVzBjTTNYV2xZNVQzMktGMw?oc=5"
   },
   {
    "title": "Roblox’s new AI game tool pits quality against quantity - The Straits Times",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSl9RMEpiQnlXbkM1LUNNeVNnQmVCUVhuM0xtTHRYUUJxY1Qta2gyNWNLZ0kxREVXS2NoRk5IUnl2WTN6Skt3OXBLZkhubFBqVDd2OUhWVExsSFFIN2ctR0hISjdfcklGWWl5SzBJbHJfaTNtRW1rSFZIcTlwV1BKbF9UTmxWVkh1Y0l4UlN0dzdMYUNjdHBrQTZBT1c4S2dla2tnaA?oc=5"
   },
   {
-   "title": "What time is Taco Tuesday in Steal a Brainrot? - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15dGlIX1c4cGNUWHF4TnVoWXEwZTBnRTEtSXlpb3ljbUtpd21OSnczQ3pxZEQ3dWdPT0FQZ25JUy1BQ0hYa3JSWElUYWw4NkVuSDVFRHBYTkpXWGc2MnM5SDE4TlpfWHdqUkNjcVBua0N0N0NzbVVMcw?oc=5"
+   "title": "Sony Pictures' Jumanji: Open World Takes Over Steal a Brainrot on Roblox and Steal the Brainrot on Fortnite Ahead of Christmas Day Release - The Eastern Herald",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNTTNQamt5QmZfd3d1SDBUR3QxN2FObm04VTJZaFZEZ1gyMjZZaFJPR0RGbi1paVRESk10bE1HTmF2RnQ4VjhzT3FCTkdVQTUxNWJiRWRlVkZERTJOblN1SUdsX0VSMDAzOExlMm1XZUY2VENaSlFhNzdNVzZONVphLTdZcWZCZEdpREdaWE5GLWwyZ3JjUFdSdkppbzdvSllza1JBVWZzTjNfSmlpeVBYRC10bGZPTVdjV0FTcjRwT1I5Tk1LN0w0OWhyNGptRF95UG82Y1FPOEtiQVhFTTlFeVk0RzhOcGxja1JIZU1hdE5HTDltWGZSamtLcXdDbVE0X0NBcFNvNjM?oc=5"
   },
   {
-   "title": "Fortnite Steal the Brainrot codes (December 2026) - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmJ6S1BDOU9SMHh1TS0tdHJZb3UyLU5ueHZjQlpXTFF6WmI3clRPT3F6d3VlbHJhWkota0VlTXRVSFdvYjlnNVNlbHpuTTZPWmxITV9jdnBheF9mNGhMeF9nRWN4RHJjS2psdXVFT2NDeFMzMlFJblNzQlR2MHVnLQ?oc=5"
+   "title": "Roblox Releases 2026 Replay With Gaming and Player Statistics - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FeE9QdzNPN0s2NXU4bmlfOXpJZEJJNm5uQTVEWldMbEh4YUs4LU10dno2RklYLUdLbkVqNFVCMTNIV3J1R1l3Y1dBemt4N0p4TG43OVlfQV9BaEpqTTZEdTBkQUhPN2pHcXZ6OXZ3aVFLTDMwX0VR?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-14 03:06",
-   "msg": "5 tren baru terdeteksi"
-  },
-  {
-   "t": "12-14 03:06",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-15 09:22",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-15 09:22",
-   "msg": "Metrik diperbarui: views=1209 avg7=1801"
-  },
   {
    "t": "12-15 09:22",
    "msg": "7 tren baru terdeteksi"
@@ -143,14 +135,25 @@
   {
    "t": "12-17 17:34",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-18 03:42",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-18 03:42",
+   "msg": "Metrik diperbarui: views=1210 avg7=1802"
+  },
+  {
+   "t": "12-18 03:42",
+   "msg": "4 tren baru terdeteksi"
+  },
+  {
+   "t": "12-18 03:42",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-08 22:58",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1794). Turun -32.7%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-09 09:13",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1800). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -204,6 +207,11 @@
   {
    "t": "12-17 17:34",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-18 03:42",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1802). Turun -32.9%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
  ],
