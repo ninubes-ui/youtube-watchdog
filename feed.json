@@ -1,6 +1,6 @@
 {
- "ts": 1797614236,
- "rendered": "2026-12-18 17:17:16",
+ "ts": 1797651527,
+ "rendered": "2026-12-19 03:38:47",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-18 17:17 UTC",
+ "last_run": "2026-12-19 03:38 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1210,
@@ -65,25 +65,9 @@
   {
    "title": "Roblox Releases 2026 Replay With Gaming and Player Statistics - BeritaJejaring.co.id",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FeE9QdzNPN0s2NXU4bmlfOXpJZEJJNm5uQTVEWldMbEh4YUs4LU10dno2RklYLUdLbkVqNFVCMTNIV3J1R1l3Y1dBemt4N0p4TG43OVlfQV9BaEpqTTZEdTBkQUhPN2pHcXZ6OXZ3aVFLTDMwX0VR?oc=5"
-  },
-  {
-   "title": "All games participating in Roblox Giftplosion 2026 - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmJOWkUzbHBZR2V4YUtzZEU1Ni1JZi04Y2NmU2pGQnc1bjU1NFluaEtfSlRHSGZSSFdRRWZPQllEN2VIOXUyMDcyQ2hwUlZ2aFRiNHFqSmY0MndaQjNjd1FEQ1Z3MHh6YWM2bnprU180dFdLZHYzTjhBQ3Y0Vk1FS1ZSanZScHBfN0lhamxFM0Q?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-16 05:30",
-   "msg": "2 tren baru terdeteksi"
-  },
-  {
-   "t": "12-16 05:30",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-16 20:42",
-   "msg": "Cek API key: VALID"
-  },
   {
    "t": "12-16 20:42",
    "msg": "Metrik diperbarui: views=1210 avg7=1801"
@@ -159,14 +143,21 @@
   {
    "t": "12-18 17:17",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-19 03:38",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-19 03:38",
+   "msg": "Metrik diperbarui: views=1210 avg7=1802"
+  },
+  {
+   "t": "12-19 03:38",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-10 02:13",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1800). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-11 05:09",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1208 views (baseline 1800). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -221,10 +212,15 @@
    "t": "12-18 17:17",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1802). Turun -32.9%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
+  },
+  {
+   "t": "12-19 03:38",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1802). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
   }
  ],
  "alert": {
   "metric": true,
-  "trend": true
+  "trend": false
  }
 }
