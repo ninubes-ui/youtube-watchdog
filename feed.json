@@ -1,6 +1,6 @@
 {
- "ts": 1797916581,
- "rendered": "2026-12-22 05:16:21",
+ "ts": 1797964782,
+ "rendered": "2026-12-22 18:39:42",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,11 +9,11 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-22 05:16 UTC",
+ "last_run": "2026-12-22 18:39 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1210,
-  "avg7": 1803,
+  "avg7": 1804,
   "delta_pct": "-32.9%"
  },
  "discord": {
@@ -47,16 +47,16 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUhjbXRSb0hBQm1sQnR2SWpVZEg0T2p6ZUdVZmZTZTM4ZnRYMjl4dDhhOVMySGdNRDdzazQ4Qjl4cjBac1VKUXJUMHd6NWd4QkpSaFJUR293bl9HdVY4X0FQU3JqRm45WXhwelhNdkNBcG1qZnY4R1B2Y09CSjZTYnBxWWJFRF85X19CeWRjcDNKcERrRUxLYjRlbFgxTDQ?oc=5"
   },
   {
+   "title": "David Baszucki personally named in Roblox lawsuit - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkFMX1dvcnppdURlYkE2dWx2VURCYWpWUVlXSGN3dGFraHQ3VnFTZURQaTRqbjBabFFmdEFZcXFNWTJ5SWhFQ0Z2bHZ5UVJCbFpUUEU3YU1FQWt5SE5Pcjk4bTJSam5CTzg0M1Q0cVlzOWxodG5DZThrNG5NN0tsRW83SDNHSTBR?oc=5"
+  },
+  {
    "title": "Grow a Garden Christmas Kitsune guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDlzTmV2QVotWTd5MExRaVJlVV9Kc1JsM21ydzBqNjhUYXZGYVZqS0d0Z1JfUHI1STRmeV85cVBacDBjTmcxcHJTaE5IcjZjWmJ4YWpEYkhiN0VSQmxER2U0a2tsZE5FZWJHV01tNS1FMUJROS1EMFhQZ0pSZU1kdQ?oc=5"
   },
   {
    "title": "Grow a Garden Christmas Pets: Best Abilities, XP Methods, and Setups - MMOexp",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkxqeUh6SGljSS1IYl90dlhzU1lLcWdFVXRtUG03c2xPamRFYWJ6QzNyWWZ2LWR0aHc1b1VneUh6RGhmU3hkSnhFN0UwUE5iZmN4T1RWR0E3c0o4Mmx5d3Joc25YVlRHNnExWlRJak1UTnZCajl5azRma1A5bkQ2YXloRjFkQkFDRnU1S08yVTBxMUNjLXkwa1VFTUowZFU?oc=5"
-  },
-  {
-   "title": "How to Get the Frog Nogg in Steal a Brainrot – Giftsplosion Event 2026 - Pro Game Guides",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXVpeGZ5d3Zfck5LNEx6UmVobDFZT1FhaDhFeFI4X0NkVHhuZGxsU2J1WWotYmVDMkRJY0pndFZCWjV1Z0hIUmtrdkVSQUV0T2k1Ti0xVlpGNVhMbGFQMzNzVmJkOUJLblVXUTZFd3ozSmo3LTB5YTcxVTJQZ252eFF1RXM2bU9RWTBZYi1Da3M0V1ptWXBQdjRtbmdNRUEtZlAxYg?oc=5"
   },
   {
    "title": "Grow a Garden Yule Log guide - Sportskeeda",
@@ -67,27 +67,11 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY0M3THBEMlRQRU5NbVhRaGY4dG9takFFV3RaM2JJbHA3SWNYbWdDQ2tmcEhOYllaZXZ5OW1OdUY0QU94YUZNcFNDalJPb2k1bzNUakZGNDVybU5adVJ1cjVQZTM1VVNNTzdpOExBb2pMN053TXR4bzA5VEZpeUtITGtrb3dWNm1MQmRyMjg2S0xaQ1BIX3NROFIzem1HZm5XNjRxSy1raVUxd2xNdHZOS2tMNS1xdDUtTl9INVhleVN6SXZ0VkRocGMxUQ?oc=5"
   },
   {
-   "title": "Jumanji Brainrots Take Over Roblox and Fortnite Dec 19 - TechnoSports Media Group",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTFo5b0VXTkhKZkc3TTEySDlPWUZPLXlQbnoxMGZ3enJ0MlhNSzBqdnBPczlGdlljTWpiWWtMWVc5Qms2X3h0VVBGWjVWNm0wTVlTbVE0LXdtWjh1X3k3Tl9xLU9rangxaXpLSHF2WHN5QTVzNjJvTlBkRXowVVF6QnZ3MnBNWWpncFE?oc=5"
+   "title": "All Berry plants in Roblox’s Grow a Garden & how to get them - Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmJ5UW9aY2l5eUlIUlBuNXB0S0wtU0tMS2VCR0FSY3NWWnFzU2g2YTJaZFZzV0RKNzhMX053cGpiVWFWeHZaNVNlYmlvYmtDUlFCOE00N3RNa05scGlXb0YwLUdPbk0zLTZnVXB2cFdrTGNIeG14WmN3Z0l0OXdjbDlMeUV5TXVpTUNlYVNPZF9VOUtuVURfNU43cVB1Zw?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-19 16:26",
-   "msg": "Metrik diperbarui: views=1210 avg7=1803"
-  },
-  {
-   "t": "12-19 16:26",
-   "msg": "3 tren baru terdeteksi"
-  },
-  {
-   "t": "12-19 16:26",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-20 03:22",
-   "msg": "Cek API key: VALID"
-  },
   {
    "t": "12-20 03:22",
    "msg": "Metrik diperbarui: views=1210 avg7=1803"
@@ -159,14 +143,25 @@
   {
    "t": "12-22 05:16",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-22 18:39",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-22 18:39",
+   "msg": "Metrik diperbarui: views=1210 avg7=1804"
+  },
+  {
+   "t": "12-22 18:39",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-22 18:39",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-16 20:42",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-17 04:24",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
@@ -219,6 +214,11 @@
   },
   {
    "t": "12-22 05:16",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-22 18:39",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
