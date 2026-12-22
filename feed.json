@@ -1,6 +1,6 @@
 {
- "ts": 1797885783,
- "rendered": "2026-12-21 20:43:03",
+ "ts": 1797916581,
+ "rendered": "2026-12-22 05:16:21",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-21 20:43 UTC",
+ "last_run": "2026-12-22 05:16 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1210,
@@ -23,6 +23,14 @@
  },
  "trends": [
   {
+   "title": "FTC sues Roblox and CEO David Baszucki over child safety claims - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2pKRTdac2JoTUpBUmFoSU94d2ZoM2RhRVRkcHMxajQtNGRXTGNkN1VzOWMzTnNqU3FENFhITXZ1ZGZBdDRqSTREYWNfNF9sT2VtNlRnUEg4WG9ZbXdwcVoyakRBUjdVeWZEWi1rcTkxWHpxLXpQc1NkSnlkNVJsdXhuMVZKWjZjUmVBem5saTg0RWVSYnc?oc=5"
+  },
+  {
+   "title": "Anime Pixel Legends Codes (December 2026) - Anime Pixel Legends [Roblox] Guide - IGN",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
+  },
+  {
    "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\" - CBS News",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOW1jLXdhU1l0ZUFtTlBZZDROaWVvckhaQ0FoM1VyNlprWUhjWVk1NDRoVEpDZENlMVJBMUJobzdjV1pYQXhPRnk3RWxvbGtUMG9tajVxMUdYd1ZZQ05vRnR6MWM0d0txUjlxeWRndjA4ZXN5ZFZRb0x3WUJqRnltQS13bG0?oc=5"
   },
@@ -35,36 +43,28 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmR4TE0wWkplUWpfam9vbHhkV1pLSzNjNFZwVm9ubnNCZzNXdE0wWFZKUnhVM2NNN1VJdjhGdEVKaHJVSzFIMjJDWlVraW9DbFQ2eWNwMzNHanJNRVNZQml5RXFYZHFEUkptOU9OUWpLRlpjWWpHXzgycGdqUXc2TUR1NFVXTVd1RUpRdDRLYVZYWmpwOGIxekh1Yw?oc=5"
   },
   {
-   "title": "Anime Pixel Legends Codes (December 2026) - Anime Pixel Legends [Roblox] Guide - IGN",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
-  },
-  {
-   "title": "All commands in Roblox Bedwars - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE92TXNTLU1qYTE4dTlySlY5SmpjX090VV9tdTl1dVNadzZlNUdHZVc2TmVYRllnRGZ4T0hGYWNJZy12V2VRaUFBTFVLSXRZMU5lVFVaaG5BWWVMS0ktT0prM0RKODZHb2NOYVZFME94X21TeW9IeXg2ajJPMmY?oc=5"
-  },
-  {
-   "title": "Steal a Brainrot codes (December 2026) - Maximise your moneymaker brainrots - Pocket Gamer",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jOUtvWmQ3M0w4clIzU0l2dnJfTGQ2ZkRSTllUcHRCY2ZLTXBKZnMtb1hnT2FHMEpzWkZEWXVOY2FUOEttOE9IVFV0SVBKMWlzdmczNWJoSzVEZGx5YWtsTktwRHgwdm03Q2c?oc=5"
+   "title": "FTC Sues Roblox over Child Safety Claims: What Investors Need to Know - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUhjbXRSb0hBQm1sQnR2SWpVZEg0T2p6ZUdVZmZTZTM4ZnRYMjl4dDhhOVMySGdNRDdzazQ4Qjl4cjBac1VKUXJUMHd6NWd4QkpSaFJUR293bl9HdVY4X0FQU3JqRm45WXhwelhNdkNBcG1qZnY4R1B2Y09CSjZTYnBxWWJFRF85X19CeWRjcDNKcERrRUxLYjRlbFgxTDQ?oc=5"
   },
   {
    "title": "Grow a Garden Christmas Kitsune guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDlzTmV2QVotWTd5MExRaVJlVV9Kc1JsM21ydzBqNjhUYXZGYVZqS0d0Z1JfUHI1STRmeV85cVBacDBjTmcxcHJTaE5IcjZjWmJ4YWpEYkhiN0VSQmxER2U0a2tsZE5FZWJHV01tNS1FMUJROS1EMFhQZ0pSZU1kdQ?oc=5"
   },
   {
-   "title": "Grow a Garden Yule Log guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqNFRQMEZxb0kxdDROajJTbTd3T0FyRWlZWlZWYlh5MlgtREppT21oUmlTSnNZLWpKaVF2dkpLQU5XcmJuNE81M2VIQjZxdlA5NHJsWGh2SDhDbnoyZHN5c3F6T0dNLUxKcWdMbzZSeHl0Q0hr?oc=5"
+   "title": "Grow a Garden Christmas Pets: Best Abilities, XP Methods, and Setups - MMOexp",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkxqeUh6SGljSS1IYl90dlhzU1lLcWdFVXRtUG03c2xPamRFYWJ6QzNyWWZ2LWR0aHc1b1VneUh6RGhmU3hkSnhFN0UwUE5iZmN4T1RWR0E3c0o4Mmx5d3Joc25YVlRHNnExWlRJak1UTnZCajl5azRma1A5bkQ2YXloRjFkQkFDRnU1S08yVTBxMUNjLXkwa1VFTUowZFU?oc=5"
   },
   {
    "title": "How to Get the Frog Nogg in Steal a Brainrot – Giftsplosion Event 2026 - Pro Game Guides",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXVpeGZ5d3Zfck5LNEx6UmVobDFZT1FhaDhFeFI4X0NkVHhuZGxsU2J1WWotYmVDMkRJY0pndFZCWjV1Z0hIUmtrdkVSQUV0T2k1Ti0xVlpGNVhMbGFQMzNzVmJkOUJLblVXUTZFd3ozSmo3LTB5YTcxVTJQZ252eFF1RXM2bU9RWTBZYi1Da3M0V1ptWXBQdjRtbmdNRUEtZlAxYg?oc=5"
   },
   {
-   "title": "Roblox and Fortnite turn The Rock and Jack Black into Brainrot in bizarre Jumanji crossover - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY0M3THBEMlRQRU5NbVhRaGY4dG9takFFV3RaM2JJbHA3SWNYbWdDQ2tmcEhOYllaZXZ5OW1OdUY0QU94YUZNcFNDalJPb2k1bzNUakZGNDVybU5adVJ1cjVQZTM1VVNNTzdpOExBb2pMN053TXR4bzA5VEZpeUtITGtrb3dWNm1MQmRyMjg2S0xaQ1BIX3NROFIzem1HZm5XNjRxSy1raVUxd2xNdHZOS2tMNS1xdDUtTl9INVhleVN6SXZ0VkRocGMxUQ?oc=5"
+   "title": "Grow a Garden Yule Log guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqNFRQMEZxb0kxdDROajJTbTd3T0FyRWlZWlZWYlh5MlgtREppT21oUmlTSnNZLWpKaVF2dkpLQU5XcmJuNE81M2VIQjZxdlA5NHJsWGh2SDhDbnoyZHN5c3F6T0dNLUxKcWdMbzZSeHl0Q0hr?oc=5"
   },
   {
-   "title": "All Flower Plants in Roblox’s Grow a Garden & how to get them - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWRvMGZFZ05LUVhCX21xX21pNUNUVE9OdTVSUTR6bGZnYV9FVGEzVkJscUd3RlJnaDhnOXFVd25XeVZNUEZvbm5nb09veXRQRkFHQ3EyUkVOcjR1emJ2ZlRZZm0wLWIxRkljU0lSdXBqUVN3ekc3OFdYVGhsWGFEd1Z4Wi1KTVY4bHJabFhmcEtXTmtkcm1PZU5FQml2Yms?oc=5"
+   "title": "Roblox and Fortnite turn The Rock and Jack Black into Brainrot in bizarre Jumanji crossover - Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY0M3THBEMlRQRU5NbVhRaGY4dG9takFFV3RaM2JJbHA3SWNYbWdDQ2tmcEhOYllaZXZ5OW1OdUY0QU94YUZNcFNDalJPb2k1bzNUakZGNDVybU5adVJ1cjVQZTM1VVNNTzdpOExBb2pMN053TXR4bzA5VEZpeUtITGtrb3dWNm1MQmRyMjg2S0xaQ1BIX3NROFIzem1HZm5XNjRxSy1raVUxd2xNdHZOS2tMNS1xdDUtTl9INVhleVN6SXZ0VkRocGMxUQ?oc=5"
   },
   {
    "title": "Jumanji Brainrots Take Over Roblox and Fortnite Dec 19 - TechnoSports Media Group",
@@ -72,22 +72,6 @@
   }
  ],
  "events": [
-  {
-   "t": "12-19 03:38",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-19 03:38",
-   "msg": "Metrik diperbarui: views=1210 avg7=1802"
-  },
-  {
-   "t": "12-19 03:38",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-19 16:26",
-   "msg": "Cek API key: VALID"
-  },
   {
    "t": "12-19 16:26",
    "msg": "Metrik diperbarui: views=1210 avg7=1803"
@@ -159,14 +143,25 @@
   {
    "t": "12-21 20:43",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-22 05:16",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-22 05:16",
+   "msg": "Metrik diperbarui: views=1210 avg7=1803"
+  },
+  {
+   "t": "12-22 05:16",
+   "msg": "3 tren baru terdeteksi"
+  },
+  {
+   "t": "12-22 05:16",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-16 05:30",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1209 views (baseline 1801). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-16 20:42",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
@@ -219,6 +214,11 @@
   },
   {
    "t": "12-21 20:43",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-22 05:16",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
