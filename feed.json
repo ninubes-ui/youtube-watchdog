@@ -1,15 +1,15 @@
 {
- "ts": 1797964782,
- "rendered": "2026-12-22 18:39:42",
+ "ts": 1798000377,
+ "rendered": "2026-12-23 04:32:57",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-22 18:39 UTC",
+ "last_run": "2026-12-23 04:32 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1210,
@@ -23,16 +23,16 @@
  },
  "trends": [
   {
+   "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\" - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOW1jLXdhU1l0ZUFtTlBZZDROaWVvckhaQ0FoM1VyNlprWUhjWVk1NDRoVEpDZENlMVJBMUJobzdjV1pYQXhPRnk3RWxvbGtUMG9tajVxMUdYd1ZZQ05vRnR6MWM0d0txUjlxeWRndjA4ZXN5ZFZRb0x3WUJqRnltQS13bG0?oc=5"
+  },
+  {
    "title": "FTC sues Roblox and CEO David Baszucki over child safety claims - Startup Fortune",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2pKRTdac2JoTUpBUmFoSU94d2ZoM2RhRVRkcHMxajQtNGRXTGNkN1VzOWMzTnNqU3FENFhITXZ1ZGZBdDRqSTREYWNfNF9sT2VtNlRnUEg4WG9ZbXdwcVoyakRBUjdVeWZEWi1rcTkxWHpxLXpQc1NkSnlkNVJsdXhuMVZKWjZjUmVBem5saTg0RWVSYnc?oc=5"
   },
   {
    "title": "Anime Pixel Legends Codes (December 2026) - Anime Pixel Legends [Roblox] Guide - IGN",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
-  },
-  {
-   "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\" - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOW1jLXdhU1l0ZUFtTlBZZDROaWVvckhaQ0FoM1VyNlprWUhjWVk1NDRoVEpDZENlMVJBMUJobzdjV1pYQXhPRnk3RWxvbGtUMG9tajVxMUdYd1ZZQ05vRnR6MWM0d0txUjlxeWRndjA4ZXN5ZFZRb0x3WUJqRnltQS13bG0?oc=5"
   },
   {
    "title": "Oppenheimer Lifts Roblox Target to $84 as Engagement Accelerates - BigGo Finance",
@@ -43,12 +43,20 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmR4TE0wWkplUWpfam9vbHhkV1pLSzNjNFZwVm9ubnNCZzNXdE0wWFZKUnhVM2NNN1VJdjhGdEVKaHJVSzFIMjJDWlVraW9DbFQ2eWNwMzNHanJNRVNZQml5RXFYZHFEUkptOU9OUWpLRlpjWWpHXzgycGdqUXc2TUR1NFVXTVd1RUpRdDRLYVZYWmpwOGIxekh1Yw?oc=5"
   },
   {
+   "title": "David Baszucki personally named in Roblox lawsuit - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkFMX1dvcnppdURlYkE2dWx2VURCYWpWUVlXSGN3dGFraHQ3VnFTZURQaTRqbjBabFFmdEFZcXFNWTJ5SWhFQ0Z2bHZ5UVJCbFpUUEU3YU1FQWt5SE5Pcjk4bTJSam5CTzg0M1Q0cVlzOWxodG5DZThrNG5NN0tsRW83SDNHSTBR?oc=5"
+  },
+  {
    "title": "FTC Sues Roblox over Child Safety Claims: What Investors Need to Know - TipRanks",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUhjbXRSb0hBQm1sQnR2SWpVZEg0T2p6ZUdVZmZTZTM4ZnRYMjl4dDhhOVMySGdNRDdzazQ4Qjl4cjBac1VKUXJUMHd6NWd4QkpSaFJUR293bl9HdVY4X0FQU3JqRm45WXhwelhNdkNBcG1qZnY4R1B2Y09CSjZTYnBxWWJFRF85X19CeWRjcDNKcERrRUxLYjRlbFgxTDQ?oc=5"
   },
   {
-   "title": "David Baszucki personally named in Roblox lawsuit - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQkFMX1dvcnppdURlYkE2dWx2VURCYWpWUVlXSGN3dGFraHQ3VnFTZURQaTRqbjBabFFmdEFZcXFNWTJ5SWhFQ0Z2bHZ5UVJCbFpUUEU3YU1FQWt5SE5Pcjk4bTJSam5CTzg0M1Q0cVlzOWxodG5DZThrNG5NN0tsRW83SDNHSTBR?oc=5"
+   "title": "GUILD WARS Roblox codes (December 2026) - Destructoid",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ra0x6RFpJc2JQbURORkVvckptMW9uTGtGcDZ1a3NOZWtMN3lqUFUwN2J0OEFjOWV2T0w4cXVpMVBZYnJVQ3A3RERyYzJOUlRaQnItemptcGg2bVRmQUlaZUZB?oc=5"
+  },
+  {
+   "title": "Grow a Garden Frozen Ghoul pet guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiWnVxN0I3UXVTb0k1MV9pNlBYZm56X0tFVlFqQVgwa2VuV2dZZGtwck9GZHhXSG1UZVY3cURpZWEwOHl0RmZkeTBlSmZJUFMwTU9HRWdLamtSQjk1ZkRSV29Zd1Q3NVJmS2J3WWgtWE1aeXJtbXBLS09NckxBNFk?oc=5"
   },
   {
    "title": "Grow a Garden Christmas Kitsune guide - Sportskeeda",
@@ -61,33 +69,9 @@
   {
    "title": "Grow a Garden Yule Log guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqNFRQMEZxb0kxdDROajJTbTd3T0FyRWlZWlZWYlh5MlgtREppT21oUmlTSnNZLWpKaVF2dkpLQU5XcmJuNE81M2VIQjZxdlA5NHJsWGh2SDhDbnoyZHN5c3F6T0dNLUxKcWdMbzZSeHl0Q0hr?oc=5"
-  },
-  {
-   "title": "Roblox and Fortnite turn The Rock and Jack Black into Brainrot in bizarre Jumanji crossover - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY0M3THBEMlRQRU5NbVhRaGY4dG9takFFV3RaM2JJbHA3SWNYbWdDQ2tmcEhOYllaZXZ5OW1OdUY0QU94YUZNcFNDalJPb2k1bzNUakZGNDVybU5adVJ1cjVQZTM1VVNNTzdpOExBb2pMN053TXR4bzA5VEZpeUtITGtrb3dWNm1MQmRyMjg2S0xaQ1BIX3NROFIzem1HZm5XNjRxSy1raVUxd2xNdHZOS2tMNS1xdDUtTl9INVhleVN6SXZ0VkRocGMxUQ?oc=5"
-  },
-  {
-   "title": "All Berry plants in Roblox’s Grow a Garden & how to get them - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSmJ5UW9aY2l5eUlIUlBuNXB0S0wtU0tMS2VCR0FSY3NWWnFzU2g2YTJaZFZzV0RKNzhMX053cGpiVWFWeHZaNVNlYmlvYmtDUlFCOE00N3RNa05scGlXb0YwLUdPbk0zLTZnVXB2cFdrTGNIeG14WmN3Z0l0OXdjbDlMeUV5TXVpTUNlYVNPZF9VOUtuVURfNU43cVB1Zw?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-20 03:22",
-   "msg": "Metrik diperbarui: views=1210 avg7=1803"
-  },
-  {
-   "t": "12-20 03:22",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-20 16:42",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-20 16:42",
-   "msg": "Metrik diperbarui: views=1210 avg7=1803"
-  },
   {
    "t": "12-20 16:42",
    "msg": "1 tren baru terdeteksi"
@@ -159,14 +143,25 @@
   {
    "t": "12-22 18:39",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-23 04:32",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-23 04:32",
+   "msg": "Metrik diperbarui: views=1210 avg7=1804"
+  },
+  {
+   "t": "12-23 04:32",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-23 04:32",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-17 04:24",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-17 17:34",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1801). Turun -32.8%  Laporan sudah kukirim ke Discord.",
@@ -220,6 +215,11 @@
   {
    "t": "12-22 18:39",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-23 04:32",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
  ],
