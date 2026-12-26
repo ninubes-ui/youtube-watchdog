@@ -1,6 +1,6 @@
 {
- "ts": 1798258723,
- "rendered": "2026-12-26 04:18:43",
+ "ts": 1798305272,
+ "rendered": "2026-12-26 17:14:32",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-26 04:18 UTC",
+ "last_run": "2026-12-26 17:14 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1211,
@@ -31,16 +31,8 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
   },
   {
-   "title": "Roblox's $75 Million Texas Settlement Sets a Price Other States Will Study - Startup Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTUxrbWJwd3N5em1RWC1hakJvYXdjeGNyTWhkX0ZiQlZ6MUZ2Qm5oaUx4QS1lQUtDekwxS21peEtRcVVmR3JrRUdoeHZxRUZhTERuVHRoSTNwMWdjWXdlMWxKUTVhV1BuLVZBb3N0QzJneGpZMzRzUl9IWlBkczFOT3BQYU5zMjdhM0NmMXgtcEEwSFl3bzREZDYxTjR3YUM0X0E?oc=5"
-  },
-  {
    "title": "Roblox Giftsplosion: Day 2 Time & Free Items - theoptimist.news",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAya3lVMW44TFJGZXdMNHpVYTh2cFJrNnFNYTU2QzhCNGNneElKMVhTc19xaGtoVGRfRmg1dGNSWWRYR2FKYy02LU1IUldmWTNUekx3NVhKOEp2WlR4LWJkaA?oc=5"
-  },
-  {
-   "title": "Steal the Brainrot Fortnite Codes (December 2026) - Beebom",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yb1E5REE1YlN1WHdPcTVFSjVCZHlUX2dGOVZPcmJSRDZsZThxLXRkbV8wUmZYLWR5cENBT1daOTVLbmVNckZfVkptR3R3emx5NVpRZEloNVRnOENucU5FZDc0ONIBaEFVX3lxTE02YVNtWi1ZcHhzMHpJNUw1bzFHSDkzcVN0RndEOE5VYXpNb2ZCM2R3aEROX3JqcGMxSjk5WEtfTkNnY2gwNGtIV3RHSXBWeE1KSW5tNW5Rb2xIQVA3VjNSYl9QbnFCWFZV?oc=5"
   },
   {
    "title": "Steal a Brainrot Update Log, Next Update Time and Countdown - Nerd's Chalk",
@@ -48,18 +40,6 @@
   }
  ],
  "events": [
-  {
-   "t": "12-23 18:35",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-23 18:35",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-24 04:39",
-   "msg": "Cek API key: VALID"
-  },
   {
    "t": "12-24 04:39",
    "msg": "Metrik diperbarui: views=1210 avg7=1804"
@@ -135,14 +115,21 @@
   {
    "t": "12-26 04:18",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-26 17:14",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-26 17:14",
+   "msg": "Metrik diperbarui: views=1211 avg7=1804"
+  },
+  {
+   "t": "12-26 17:14",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-20 16:42",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-21 03:42",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -197,10 +184,15 @@
    "t": "12-26 04:18",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1211 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
+  },
+  {
+   "t": "12-26 17:14",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1211 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
   }
  ],
  "alert": {
   "metric": true,
-  "trend": true
+  "trend": false
  }
 }
