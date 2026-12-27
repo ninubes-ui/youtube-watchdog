@@ -1,20 +1,20 @@
 {
- "ts": 1798343889,
- "rendered": "2026-12-27 03:58:09",
+ "ts": 1798393414,
+ "rendered": "2026-12-27 17:43:34",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1214 views (baseline 1804). Turun -32.7%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1214 views (baseline 1806). Turun -32.8%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-27 03:58 UTC",
+ "last_run": "2026-12-27 17:43 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1214,
   "avg7": 1806,
-  "delta_pct": "-32.7%"
+  "delta_pct": "-32.8%"
  },
  "discord": {
   "ok": true,
@@ -23,12 +23,12 @@
  },
  "trends": [
   {
-   "title": "[roblox] the battle bricks | 3 star subchapter unit concept - YouTube",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE56T0NaLW16S0J1VHh4XzdFSURuLTVnbW9vLTJ0NjBVZF8yLVlUWHZ4X2d3TDktc2pnMTJLNXVHcXowQQ?oc=5"
-  },
-  {
    "title": "Anime Pixel Legends Codes (December 2026) - Anime Pixel Legends [Roblox] Guide - IGN",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
+  },
+  {
+   "title": "Grow a Garden Frostipede pet guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MbzNFM2RIY2NXUVA4emtnNXJUd0l0Sml2V2lHVlFoT084WnBSUFA3b3I3WUh5YzlzR0tXTjRvOXRVS3RRZEVFYjJIaFVCY2lmTE5rYnhtQzZMWkhOWmJaRmJPXzl3UUE3Wmw0VVVaSXVaZF93SkMtSWhaVXk?oc=5"
   },
   {
    "title": "Steal a Brainrot Update Log, Next Update Time and Countdown - Nerd's Chalk",
@@ -36,22 +36,6 @@
   }
  ],
  "events": [
-  {
-   "t": "12-24 18:13",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-24 18:13",
-   "msg": "Metrik diperbarui: views=1210 avg7=1804"
-  },
-  {
-   "t": "12-24 18:13",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-24 18:13",
-   "msg": "Discord: terkirim"
-  },
   {
    "t": "12-25 04:20",
    "msg": "Cek API key: VALID"
@@ -123,14 +107,25 @@
   {
    "t": "12-27 03:58",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-27 17:43",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-27 17:43",
+   "msg": "Metrik diperbarui: views=1214 avg7=1806"
+  },
+  {
+   "t": "12-27 17:43",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-27 17:43",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-21 20:43",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-22 05:16",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -185,10 +180,15 @@
    "t": "12-27 03:58",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1214 views (baseline 1804). Turun -32.7%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
+  },
+  {
+   "t": "12-27 17:43",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1214 views (baseline 1806). Turun -32.8%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
   }
  ],
  "alert": {
   "metric": true,
-  "trend": false
+  "trend": true
  }
 }
