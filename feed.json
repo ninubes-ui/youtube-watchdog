@@ -1,20 +1,20 @@
 {
- "ts": 1798305272,
- "rendered": "2026-12-26 17:14:32",
+ "ts": 1798343889,
+ "rendered": "2026-12-27 03:58:09",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
  "status_text": "Agen sedang sibuk",
- "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1211 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+ "task": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1214 views (baseline 1804). Turun -32.7%  Laporan sudah kukirim ke Discord.",
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-26 17:14 UTC",
+ "last_run": "2026-12-27 03:58 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
-  "last_views": 1211,
-  "avg7": 1804,
-  "delta_pct": "-32.9%"
+  "last_views": 1214,
+  "avg7": 1806,
+  "delta_pct": "-32.7%"
  },
  "discord": {
   "ok": true,
@@ -31,28 +31,12 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
   },
   {
-   "title": "Roblox Giftsplosion: Day 2 Time & Free Items - theoptimist.news",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAya3lVMW44TFJGZXdMNHpVYTh2cFJrNnFNYTU2QzhCNGNneElKMVhTc19xaGtoVGRfRmg1dGNSWWRYR2FKYy02LU1IUldmWTNUekx3NVhKOEp2WlR4LWJkaA?oc=5"
-  },
-  {
    "title": "Steal a Brainrot Update Log, Next Update Time and Countdown - Nerd's Chalk",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TaDZ6NFRYUTlNOHdoU09fdW5qZ25CRXVWR3otMU5ZMV9ldjhCSDd1V0lkNTNhRlBnWG9JN2otd19HWGQ2aWFLZ3M1cFhjU2RpNE1GMHVVYTItM2xD?oc=5"
   }
  ],
  "events": [
   {
-   "t": "12-24 04:39",
-   "msg": "Metrik diperbarui: views=1210 avg7=1804"
-  },
-  {
-   "t": "12-24 04:39",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-24 04:39",
-   "msg": "Discord: terkirim"
-  },
-  {
    "t": "12-24 18:13",
    "msg": "Cek API key: VALID"
   },
@@ -126,15 +110,22 @@
   },
   {
    "t": "12-26 17:14",
+   "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-27 03:58",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-27 03:58",
+   "msg": "Metrik diperbarui: views=1214 avg7=1806"
+  },
+  {
+   "t": "12-27 03:58",
    "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-21 03:42",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-21 20:43",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -188,6 +179,11 @@
   {
    "t": "12-26 17:14",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1211 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-27 03:58",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1214 views (baseline 1804). Turun -32.7%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
  ],
