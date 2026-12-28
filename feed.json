@@ -1,6 +1,6 @@
 {
- "ts": 1798393414,
- "rendered": "2026-12-27 17:43:34",
+ "ts": 1798431991,
+ "rendered": "2026-12-28 04:26:31",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-27 17:43 UTC",
+ "last_run": "2026-12-28 04:26 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1214,
@@ -27,6 +27,14 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
   },
   {
+   "title": "Grow a Garden Narwhal pet guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84YzlJMWo0Tl82b3ZSbFpMSUcwVm1fTXU2eDJobHJFYjNTN3ltQnI2bkVqenFYTTRFOHlYMGdwaExIUUtKZnduVTdaRW9sVGVkRllaa0xZRVhuNkU3enFxTktXcGIyLVVCaVR2TU9tbmlzTDJEbHVMUQ?oc=5"
+  },
+  {
+   "title": "Grow a Garden Slushy Snowdrop seed guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1JkLVZiaGpjdV9ybk85RXc5TVpiUTRkTkU2OVNzSW9ya0lwLS0zUTMxR3BRcnRUX1hhSkFWSzEtdWNMVzZFSnU5REFqS0I0VW8tcHJzNFFnS1BrUDJuM3l2Nm1sOXhIdkJScjBTdk5oM25GSHdEc3RyZ181N2hma2U2b1o?oc=5"
+  },
+  {
    "title": "Grow a Garden Frostipede pet guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MbzNFM2RIY2NXUVA4emtnNXJUd0l0Sml2V2lHVlFoT084WnBSUFA3b3I3WUh5YzlzR0tXTjRvOXRVS3RRZEVFYjJIaFVCY2lmTE5rYnhtQzZMWkhOWmJaRmJPXzl3UUE3Wmw0VVVaSXVaZF93SkMtSWhaVXk?oc=5"
   },
@@ -37,22 +45,6 @@
  ],
  "events": [
   {
-   "t": "12-25 04:20",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-25 04:20",
-   "msg": "Metrik diperbarui: views=1210 avg7=1804"
-  },
-  {
-   "t": "12-25 04:20",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-25 04:20",
-   "msg": "Discord: terkirim"
-  },
-  {
    "t": "12-25 18:14",
    "msg": "Cek API key: VALID"
   },
@@ -122,15 +114,26 @@
   },
   {
    "t": "12-27 17:43",
+   "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-28 04:26",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-28 04:26",
+   "msg": "Metrik diperbarui: views=1214 avg7=1806"
+  },
+  {
+   "t": "12-28 04:26",
+   "msg": "2 tren baru terdeteksi"
+  },
+  {
+   "t": "12-28 04:26",
    "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-22 05:16",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-22 18:39",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1803). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -183,6 +186,11 @@
   },
   {
    "t": "12-27 17:43",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1214 views (baseline 1806). Turun -32.8%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-28 04:26",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1214 views (baseline 1806). Turun -32.8%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
