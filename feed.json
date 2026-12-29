@@ -1,6 +1,6 @@
 {
- "ts": 1798494907,
- "rendered": "2026-12-28 21:55:07",
+ "ts": 1798522915,
+ "rendered": "2026-12-29 05:41:55",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-28 21:55 UTC",
+ "last_run": "2026-12-29 05:41 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1215,
@@ -31,8 +31,16 @@
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBFNng2SjVZTERlQ3AyRVRxXzBLaUM2aXp1MFpPaDFoOVdkbFNHMTRxRXBfZFdoMzVTckRB?oc=5"
   },
   {
+   "title": "GUILD WARS Roblox codes (December 2026) - Destructoid",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ra0x6RFpJc2JQbURORkVvckptMW9uTGtGcDZ1a3NOZWtMN3lqUFUwN2J0OEFjOWV2T0w4cXVpMVBZYnJVQ3A3RERyYzJOUlRaQnItemptcGg2bVRmQUlaZUZB?oc=5"
+  },
+  {
    "title": "Steal a Brainrot codes: status and how to redeem - NeoTeo",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FYUdadS1scjhlX2xfRENYXzgyaWV2Y3BIajlUX2RSNXZCSlFvYTktNDEtMmd5bUxaRE5DMWotRHRHRzZWSjNhNjJQYWFSMU1rWXFwR0pTTG8wYURlcTNzMlEwYldTU3U0aW5lam5rVFZ4V0VxMHpVQ1l4YVFrQQ?oc=5"
+  },
+  {
+   "title": "Best Roblox Games to Play with Friends (2026) - New Game Network",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00SS1TR25HaC14SnNxZ21ZNm9vcnlFNTNkTldROWE4SkNDRmhybkM2d0NaaHNWMmExYzd0TVRTRlhfR0ZyU1NzWGJoZ2ZsNlRYaDFIa3h4TQ?oc=5"
   },
   {
    "title": "Grow a Garden Narwhal pet guide - Sportskeeda",
@@ -43,31 +51,11 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1JkLVZiaGpjdV9ybk85RXc5TVpiUTRkTkU2OVNzSW9ya0lwLS0zUTMxR3BRcnRUX1hhSkFWSzEtdWNMVzZFSnU5REFqS0I0VW8tcHJzNFFnS1BrUDJuM3l2Nm1sOXhIdkJScjBTdk5oM25GSHdEc3RyZ181N2hma2U2b1o?oc=5"
   },
   {
-   "title": "Steal a Brainrot Update Log, Next Update Time and Countdown - Nerd's Chalk",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TaDZ6NFRYUTlNOHdoU09fdW5qZ25CRXVWR3otMU5ZMV9ldjhCSDd1V0lkNTNhRlBnWG9JN2otd19HWGQ2aWFLZ3M1cFhjU2RpNE1GMHVVYTItM2xD?oc=5"
-  },
-  {
    "title": "Grow a Garden Frostipede pet guide - Sportskeeda",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MbzNFM2RIY2NXUVA4emtnNXJUd0l0Sml2V2lHVlFoT084WnBSUFA3b3I3WUh5YzlzR0tXTjRvOXRVS3RRZEVFYjJIaFVCY2lmTE5rYnhtQzZMWkhOWmJaRmJPXzl3UUE3Wmw0VVVaSXVaZF93SkMtSWhaVXk?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-26 04:18",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-26 04:18",
-   "msg": "Metrik diperbarui: views=1211 avg7=1804"
-  },
-  {
-   "t": "12-26 04:18",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-26 04:18",
-   "msg": "Discord: terkirim"
-  },
   {
    "t": "12-26 17:14",
    "msg": "Cek API key: VALID"
@@ -139,14 +127,25 @@
   {
    "t": "12-28 21:55",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-29 05:41",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-29 05:41",
+   "msg": "Metrik diperbarui: views=1215 avg7=1806"
+  },
+  {
+   "t": "12-29 05:41",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-29 05:41",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-23 04:32",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-23 18:35",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -199,6 +198,11 @@
   },
   {
    "t": "12-28 21:55",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1215 views (baseline 1806). Turun -32.7%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-29 05:41",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1215 views (baseline 1806). Turun -32.7%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
