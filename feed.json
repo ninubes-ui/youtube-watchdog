@@ -1,6 +1,6 @@
 {
- "ts": 1798572756,
- "rendered": "2026-12-29 19:32:36",
+ "ts": 1798605725,
+ "rendered": "2026-12-30 04:42:05",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-29 19:32 UTC",
+ "last_run": "2026-12-30 04:42 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1215,
@@ -31,10 +31,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ra0x6RFpJc2JQbURORkVvckptMW9uTGtGcDZ1a3NOZWtMN3lqUFUwN2J0OEFjOWV2T0w4cXVpMVBZYnJVQ3A3RERyYzJOUlRaQnItemptcGg2bVRmQUlaZUZB?oc=5"
   },
   {
-   "title": "Steal a Brainrot codes (December 2026) - Maximise your moneymaker brainrots - Pocket Gamer",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jOUtvWmQ3M0w4clIzU0l2dnJfTGQ2ZkRSTllUcHRCY2ZLTXBKZnMtb1hnT2FHMEpzWkZEWXVOY2FUOEttOE9IVFV0SVBKMWlzdmczNWJoSzVEZGx5YWtsTktwRHgwdm03Q2c?oc=5"
-  },
-  {
    "title": "Steal a Brainrot codes: status and how to redeem - NeoTeo",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FYUdadS1scjhlX2xfRENYXzgyaWV2Y3BIajlUX2RSNXZCSlFvYTktNDEtMmd5bUxaRE5DMWotRHRHRzZWSjNhNjJQYWFSMU1rWXFwR0pTTG8wYURlcTNzMlEwYldTU3U0aW5lam5rVFZ4V0VxMHpVQ1l4YVFrQQ?oc=5"
   },
@@ -47,12 +43,12 @@
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84YzlJMWo0Tl82b3ZSbFpMSUcwVm1fTXU2eDJobHJFYjNTN3ltQnI2bkVqenFYTTRFOHlYMGdwaExIUUtKZnduVTdaRW9sVGVkRllaa0xZRVhuNkU3enFxTktXcGIyLVVCaVR2TU9tbmlzTDJEbHVMUQ?oc=5"
   },
   {
-   "title": "Grow a Garden Slushy Snowdrop seed guide - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1JkLVZiaGpjdV9ybk85RXc5TVpiUTRkTkU2OVNzSW9ya0lwLS0zUTMxR3BRcnRUX1hhSkFWSzEtdWNMVzZFSnU5REFqS0I0VW8tcHJzNFFnS1BrUDJuM3l2Nm1sOXhIdkJScjBTdk5oM25GSHdEc3RyZ181N2hma2U2b1o?oc=5"
+   "title": "Top 10 Most Popular Roblox Games - powerupgaming.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yNHNNX3dMUHlpTHJPVkRjWkJzY2FialkwWHp5TXZlUXYwX0dMeFZQTVphYnJ4MmtYblNCazJUVmhReU1EVFZGanlxZVNQZ3g0ak5ZRHQxWEVzX2stWTltVkJPSUdyWThVT1FCalZpYnp1WDZvVkFJZjUxaFU?oc=5"
   },
   {
-   "title": "Fortnite Steal the Brainrot codes (January 2027) - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmJ6S1BDOU9SMHh1TS0tdHJZb3UyLU5ueHZjQlpXTFF6WmI3clRPT3F6d3VlbHJhWkota0VlTXRVSFdvYjlnNVNlbHpuTTZPWmxITV9jdnBheF9mNGhMeF9nRWN4RHJjS2psdXVFT2NDeFMzMlFJblNzQlR2MHVnLQ?oc=5"
+   "title": "Grow a Garden Slushy Snowdrop seed guide - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1JkLVZiaGpjdV9ybk85RXc5TVpiUTRkTkU2OVNzSW9ya0lwLS0zUTMxR3BRcnRUX1hhSkFWSzEtdWNMVzZFSnU5REFqS0I0VW8tcHJzNFFnS1BrUDJuM3l2Nm1sOXhIdkJScjBTdk5oM25GSHdEc3RyZ181N2hma2U2b1o?oc=5"
   },
   {
    "title": "Grow a Garden Frostipede pet guide - Sportskeeda",
@@ -61,22 +57,6 @@
  ],
  "events": [
   {
-   "t": "12-27 03:58",
-   "msg": "Metrik diperbarui: views=1214 avg7=1806"
-  },
-  {
-   "t": "12-27 03:58",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-27 17:43",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-27 17:43",
-   "msg": "Metrik diperbarui: views=1214 avg7=1806"
-  },
-  {
    "t": "12-27 17:43",
    "msg": "1 tren baru terdeteksi"
   },
@@ -146,15 +126,26 @@
   },
   {
    "t": "12-29 19:32",
+   "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-30 04:42",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-30 04:42",
+   "msg": "Metrik diperbarui: views=1215 avg7=1806"
+  },
+  {
+   "t": "12-30 04:42",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-30 04:42",
    "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-24 04:39",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-24 18:13",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -207,6 +198,11 @@
   },
   {
    "t": "12-29 19:32",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1215 views (baseline 1806). Turun -32.7%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-30 04:42",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1215 views (baseline 1806). Turun -32.7%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
