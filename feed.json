@@ -1,6 +1,6 @@
 {
- "ts": 1798673444,
- "rendered": "2026-12-30 23:30:44",
+ "ts": 1798692456,
+ "rendered": "2026-12-31 04:47:36",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-30 23:30 UTC",
+ "last_run": "2026-12-31 04:47 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1215,
@@ -25,6 +25,10 @@
   {
    "title": "Anime Pixel Legends Codes (December 2026) - Anime Pixel Legends [Roblox] Guide - IGN",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
+  },
+  {
+   "title": "Roblox - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR3FEd2VyNjNSZGZ3MnRMTW81RkR4c0FzanNreGpiWWc5bDhBRlRQYTlSQV96cFV5cjc4TXl6akV3X3RPc0lvVTA1cUx3UDVtaE9iTlR4SFl1c25XeHp6MjVudkRPSUx4MVNIbVBuSm5kSVVyNFpteDhWVHVjVGRKYUk5WQ?oc=5"
   },
   {
    "title": "Steal a Brainrot codes: status and how to redeem - NeoTeo",
@@ -53,22 +57,6 @@
  ],
  "events": [
   {
-   "t": "12-28 04:26",
-   "msg": "2 tren baru terdeteksi"
-  },
-  {
-   "t": "12-28 04:26",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-28 21:55",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-28 21:55",
-   "msg": "Metrik diperbarui: views=1215 avg7=1806"
-  },
-  {
    "t": "12-28 21:55",
    "msg": "2 tren baru terdeteksi"
   },
@@ -138,15 +126,26 @@
   },
   {
    "t": "12-30 23:30",
+   "msg": "Discord: terkirim"
+  },
+  {
+   "t": "12-31 04:47",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "12-31 04:47",
+   "msg": "Metrik diperbarui: views=1215 avg7=1806"
+  },
+  {
+   "t": "12-31 04:47",
+   "msg": "1 tren baru terdeteksi"
+  },
+  {
+   "t": "12-31 04:47",
    "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-25 04:20",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-25 18:14",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1210 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -199,6 +198,11 @@
   },
   {
    "t": "12-30 23:30",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1215 views (baseline 1806). Turun -32.7%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "12-31 04:47",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1215 views (baseline 1806). Turun -32.7%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
