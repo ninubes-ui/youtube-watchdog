@@ -1,6 +1,6 @@
 {
- "ts": 1798745164,
- "rendered": "2026-12-31 19:26:04",
+ "ts": 1798779799,
+ "rendered": "2027-01-01 05:03:19",
  "source": "github-actions",
  "state": "SIBUK",
  "stateid": "ALERT",
@@ -9,7 +9,7 @@
  "screen_text": "[ !! METRIK TURUN !! ]\n[ MENYUSUN LAPORAN ]\n\n  >> ALERT <<",
  "api_key_ok": true,
  "channel_id": "UCTo4AAkP9bPT9ux40oWmqvg",
- "last_run": "2026-12-31 19:26 UTC",
+ "last_run": "2027-01-01 05:03 UTC",
  "metrics": {
   "last_title": "Game roblox seru bisa mabar #roblox #shorts #whenyah #gameviral #semog",
   "last_views": 1215,
@@ -23,12 +23,12 @@
  },
  "trends": [
   {
-   "title": "New Antikuma Pack & Custom Transformations | Miraculous RP Roblox - YouTube - Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tN0FNd3NWcU5zeXQ1LWVLVHFQeVdwOUd4cjJ5Ynp1TFFDMDVIODZYd09zeEd3ODBkbFlV?oc=5"
-  },
-  {
    "title": "Anime Pixel Legends Codes (December 2026) - Anime Pixel Legends [Roblox] Guide - IGN",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5"
+  },
+  {
+   "title": "New Antikuma Pack & Custom Transformations | Miraculous RP Roblox - YouTube - Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5tN0FNd3NWcU5zeXQ1LWVLVHFQeVdwOUd4cjJ5Ynp1TFFDMDVIODZYd09zeEd3ODBkbFlV?oc=5"
   },
   {
    "title": "I play Roblox idk - NewsBreak: Local News & Alerts",
@@ -39,12 +39,16 @@
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tWm1zbG9hcWc1ZzEycWxuYmstX3ZnWktrNVhOUTR2T20tc1BxRHl6a0h5SjdrOURnNGhaT0tfX1BvN1NEUEk2U3ZDZjlGSzJFRUIzQi11NUduRlZyQ2RHOG9B?oc=5"
   },
   {
-   "title": "Taco Tuesday Steal a Brainrot time in India (December 30, 2026) - Sportskeeda",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0JPaF9PbDQ4RXRRZjB5WEdNdm9zRGdsRDNyd3gzUmR6R0ZONDNmOHNRN2tEQktUYUx5clEwam5rb1NNT1JJakl0ZGZxRjNDU2lYdS1BNkRDaEpjYXFsVEtiM3hESGtHS1QzYUNhcGtLemN4WXMycFBxdDNraFNHd2VPNDhUVlhtd3N3?oc=5"
+   "title": "When is Taco Tuesday in Steal a Brainrot? (December 29, 2026) - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbGpoQk41U09wUDVoNEtJMXZIUnVtOWFOWnpqVHVOTzF1R0kwZ2tDTVQ0X09nSkQ3UlBBOTFMWW5yb2RiRUEyMm1KQ2g3Q0p6VEZwZFNnS21MeU1RVXpuSjh6VHNJQ21uQWNkaG5FRmF6OVRTTk5oQTdUVGNDZm1HZkpKRQ?oc=5"
   },
   {
-   "title": "Steal A Brainrot codes (December 2026) - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hbTF4cTRZbGtaZ1Bud3J1TmhzLUhyMEMwa1NxTFh3XzY4Rk1QSXl4d3ExS18xejhaUVpZc0NkNlhVSmdiX3o5bi1mOFkzMERDYUExaTdxMC1samxuanhEM1FuczJEY2dnVER0QURBaw?oc=5"
+   "title": "Grow a Garden codes (December 2026) - Dexerto",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1RmprSXhfUVJVT19tVW44cWpiR2l6R3A1cGJwa3hqTHJHeU96QW5paVBBM0hTdGdCcG9XNDREMHhzT29EUEM3MWFMSHhDVUNjVnpmR2wwY0xXVW9ISlF3Wk0xaENJSE5hb2Y4?oc=5"
+  },
+  {
+   "title": "Taco Tuesday Steal a Brainrot time in India (December 30, 2026) - Sportskeeda",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0JPaF9PbDQ4RXRRZjB5WEdNdm9zRGdsRDNyd3gzUmR6R0ZONDNmOHNRN2tEQktUYUx5clEwam5rb1NNT1JJakl0ZGZxRjNDU2lYdS1BNkRDaEpjYXFsVEtiM3hESGtHS1QzYUNhcGtLemN4WXMycFBxdDNraFNHd2VPNDhUVlhtd3N3?oc=5"
   },
   {
    "title": "Top 10 Most Popular Roblox Games - powerupgaming.co.uk",
@@ -57,29 +61,9 @@
   {
    "title": "How to find Steal a Brainrot 67 & drop rate - Dexerto",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVlTajlIVmtQeDZfVExMcWpGeWk2RWJVMkpSaUdDZnJyLWdrYzhzakp0eGpuOWZVN04wbnI0TjlncUh2ZmtmakljXzZRM3lJVWhTWlctZTA0NFBSUmt5YlNlUDNsV3J6RmFUS0FpTE9TdGlrSmhwazRNV1R6TlJ5S0E0T2NyMmpE?oc=5"
-  },
-  {
-   "title": "Fortnite Steal the Brainrot codes (January 2027) - Dexerto",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmJ6S1BDOU9SMHh1TS0tdHJZb3UyLU5ueHZjQlpXTFF6WmI3clRPT3F6d3VlbHJhWkota0VlTXRVSFdvYjlnNVNlbHpuTTZPWmxITV9jdnBheF9mNGhMeF9nRWN4RHJjS2psdXVFT2NDeFMzMlFJblNzQlR2MHVnLQ?oc=5"
   }
  ],
  "events": [
-  {
-   "t": "12-29 05:41",
-   "msg": "1 tren baru terdeteksi"
-  },
-  {
-   "t": "12-29 05:41",
-   "msg": "Discord: terkirim"
-  },
-  {
-   "t": "12-29 19:32",
-   "msg": "Cek API key: VALID"
-  },
-  {
-   "t": "12-29 19:32",
-   "msg": "Metrik diperbarui: views=1215 avg7=1806"
-  },
   {
    "t": "12-29 19:32",
    "msg": "1 tren baru terdeteksi"
@@ -151,14 +135,25 @@
   {
    "t": "12-31 19:26",
    "msg": "Discord: terkirim"
+  },
+  {
+   "t": "01-01 05:03",
+   "msg": "Cek API key: VALID"
+  },
+  {
+   "t": "01-01 05:03",
+   "msg": "Metrik diperbarui: views=1215 avg7=1806"
+  },
+  {
+   "t": "01-01 05:03",
+   "msg": "2 tren baru terdeteksi"
+  },
+  {
+   "t": "01-01 05:03",
+   "msg": "Discord: terkirim"
   }
  ],
  "messages": [
-  {
-   "t": "12-26 04:18",
-   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1211 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
-   "kind": "alert"
-  },
   {
    "t": "12-26 17:14",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1211 views (baseline 1804). Turun -32.9%  Laporan sudah kukirim ke Discord.",
@@ -211,6 +206,11 @@
   },
   {
    "t": "12-31 19:26",
+   "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1215 views (baseline 1806). Turun -32.7%  Laporan sudah kukirim ke Discord.",
+   "kind": "alert"
+  },
+  {
+   "t": "01-01 05:03",
    "text": "METRIK TURUN: Video 'Game roblox seru bisa mabar #roblox #shorts #wheny' hanya 1215 views (baseline 1806). Turun -32.7%  Laporan sudah kukirim ke Discord.",
    "kind": "alert"
   }
